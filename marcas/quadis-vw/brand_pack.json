@@ -1,0 +1,607 @@
+{
+  "client": "quadis-vw",
+  "name": "QUADIS · Volkswagen (concesiones VW de QUADIS; concesión de ejemplo: Motorsol)",
+  "version": "0.3",
+  "validated": "",
+  "source_manual": "Borrador v0.3 de sb (3-12-2026; revisa el v0.2 del 2-12-2026 con las respuestas de Enric) con el material de Enric en Drive «Material cliente»: logos 2023 de Logos/Marcas/Volkswagen/02_Digital/01_Regular (SVG vector DarkBlue y White); tipografías VW Head y VW Text (Tipografias/Volkswagen); colores de la «Guía Volkswagen para el entorno digital» §2.7 (white000, black000, blue200, blue600) e «Identidad VW 2025» (ámbar como acento digital, sin código en el PDF); reglas de la guía digital §2.4–2.7 y de Learnings Volkswagen (Monday); convivencia marca+concesión según los WOW Days Marzá VW (Drive). Logo de concesión: Logos/Concesiones/Motorsol (SVG). Sustituye al v0.1 (que usaba At Hauss, la tipografía de QUADIS, por error).",
+  "contacts": {
+    "validator": "Enric (diseño) · Marc (criterio)",
+    "response_hours": 24
+  },
+  "kit": {
+    "storage": "sb",
+    "files": {
+      "VWHead-Regular.otf": {
+        "path": "marcas/quadis-vw/kit_src/VWHead-Regular.otf"
+      },
+      "VWHead-Bold.otf": {
+        "path": "marcas/quadis-vw/kit_src/VWHead-Bold.otf"
+      },
+      "VWText-Regular.otf": {
+        "path": "marcas/quadis-vw/kit_src/VWText-Regular.otf"
+      },
+      "VWText-Bold.otf": {
+        "path": "marcas/quadis-vw/kit_src/VWText-Bold.otf"
+      },
+      "logo-vw-blanco.svg": {
+        "path": "marcas/quadis-vw/kit_src/logo-vw-blanco.svg"
+      },
+      "logo-vw-azul.svg": {
+        "path": "marcas/quadis-vw/kit_src/logo-vw-azul.svg"
+      },
+      "quadis-motorsol-blanco.svg": {
+        "path": "marcas/concesiones/quadis-motorsol-blanco.svg"
+      },
+      "quadis-motorsol-negro.svg": {
+        "path": "marcas/concesiones/quadis-motorsol-negro.svg"
+      },
+      "quadis-marza-blanco.svg": {
+        "path": "marcas/concesiones/quadis-marza-blanco.svg"
+      },
+      "quadis-marza-negro.svg": {
+        "path": "marcas/concesiones/quadis-marza-negro.svg"
+      },
+      "quadis-dream-blanco.svg": {
+        "path": "marcas/concesiones/quadis-dream-blanco.svg"
+      },
+      "quadis-dream-negro.svg": {
+        "path": "marcas/concesiones/quadis-dream-negro.svg"
+      },
+      "quadis-auto95-blanco.svg": {
+        "path": "marcas/concesiones/quadis-auto95-blanco.svg"
+      },
+      "quadis-auto95-negro.svg": {
+        "path": "marcas/concesiones/quadis-auto95-negro.svg"
+      },
+      "quadis-andreu-blanco.svg": {
+        "path": "marcas/concesiones/quadis-andreu-blanco.svg"
+      },
+      "quadis-andreu-negro.svg": {
+        "path": "marcas/concesiones/quadis-andreu-negro.svg"
+      },
+      "quadis-armotors-blanco.svg": {
+        "path": "marcas/concesiones/quadis-armotors-blanco.svg"
+      },
+      "quadis-armotors-negro.svg": {
+        "path": "marcas/concesiones/quadis-armotors-negro.svg"
+      },
+      "quadis-ibertecno-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ibertecno-blanco.svg"
+      },
+      "quadis-ibertecno-negro.svg": {
+        "path": "marcas/concesiones/quadis-ibertecno-negro.svg"
+      },
+      "quadis-landmotors-blanco.svg": {
+        "path": "marcas/concesiones/quadis-landmotors-blanco.svg"
+      },
+      "quadis-landmotors-negro.svg": {
+        "path": "marcas/concesiones/quadis-landmotors-negro.svg"
+      },
+      "quadis-llansa-blanco.svg": {
+        "path": "marcas/concesiones/quadis-llansa-blanco.svg"
+      },
+      "quadis-llansa-negro.svg": {
+        "path": "marcas/concesiones/quadis-llansa-negro.svg"
+      },
+      "quadis-leonauto-blanco.svg": {
+        "path": "marcas/concesiones/quadis-leonauto-blanco.svg"
+      },
+      "quadis-leonauto-negro.svg": {
+        "path": "marcas/concesiones/quadis-leonauto-negro.svg"
+      },
+      "quadis-autolica-blanco.svg": {
+        "path": "marcas/concesiones/quadis-autolica-blanco.svg"
+      },
+      "quadis-autolica-negro.svg": {
+        "path": "marcas/concesiones/quadis-autolica-negro.svg"
+      },
+      "quadis-ebro-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ebro-blanco.svg"
+      },
+      "quadis-ebro-negro.svg": {
+        "path": "marcas/concesiones/quadis-ebro-negro.svg"
+      },
+      "quadis-gallery-blanco.svg": {
+        "path": "marcas/concesiones/quadis-gallery-blanco.svg"
+      },
+      "quadis-gallery-negro.svg": {
+        "path": "marcas/concesiones/quadis-gallery-negro.svg"
+      },
+      "quadis-british-blanco.svg": {
+        "path": "marcas/concesiones/quadis-british-blanco.svg"
+      },
+      "quadis-british-negro.svg": {
+        "path": "marcas/concesiones/quadis-british-negro.svg"
+      },
+      "quadis-empresas-blanco.svg": {
+        "path": "marcas/concesiones/quadis-empresas-blanco.svg"
+      },
+      "quadis-empresas-negro.svg": {
+        "path": "marcas/concesiones/quadis-empresas-negro.svg"
+      },
+      "quadis-rentacar-blanco.svg": {
+        "path": "marcas/concesiones/quadis-rentacar-blanco.svg"
+      },
+      "quadis-rentacar-negro.svg": {
+        "path": "marcas/concesiones/quadis-rentacar-negro.svg"
+      },
+      "quadis-motostore-blanco.svg": {
+        "path": "marcas/concesiones/quadis-motostore-blanco.svg"
+      },
+      "quadis-motostore-negro.svg": {
+        "path": "marcas/concesiones/quadis-motostore-negro.svg"
+      },
+      "quadis-smart-blanco.svg": {
+        "path": "marcas/concesiones/quadis-smart-blanco.svg"
+      },
+      "quadis-smart-negro.svg": {
+        "path": "marcas/concesiones/quadis-smart-negro.svg"
+      },
+      "quadis-mobikorea-blanco.svg": {
+        "path": "marcas/concesiones/quadis-mobikorea-blanco.svg"
+      },
+      "quadis-mobikorea-negro.svg": {
+        "path": "marcas/concesiones/quadis-mobikorea-negro.svg"
+      },
+      "quadis-asian-blanco.svg": {
+        "path": "marcas/concesiones/quadis-asian-blanco.svg"
+      },
+      "quadis-asian-negro.svg": {
+        "path": "marcas/concesiones/quadis-asian-negro.svg"
+      },
+      "quadis-mitsubishi-blanco.svg": {
+        "path": "marcas/concesiones/quadis-mitsubishi-blanco.svg"
+      },
+      "quadis-mitsubishi-negro.svg": {
+        "path": "marcas/concesiones/quadis-mitsubishi-negro.svg"
+      },
+      "quadis-seguros-blanco.svg": {
+        "path": "marcas/concesiones/quadis-seguros-blanco.svg"
+      },
+      "quadis-seguros-negro.svg": {
+        "path": "marcas/concesiones/quadis-seguros-negro.svg"
+      },
+      "quadis-select-blanco.svg": {
+        "path": "marcas/concesiones/quadis-select-blanco.svg"
+      },
+      "quadis-select-negro.svg": {
+        "path": "marcas/concesiones/quadis-select-negro.svg"
+      },
+      "quadis-munich-blanco.svg": {
+        "path": "marcas/concesiones/quadis-munich-blanco.svg"
+      },
+      "quadis-munich-negro.svg": {
+        "path": "marcas/concesiones/quadis-munich-negro.svg"
+      },
+      "quadis-ducati-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ducati-blanco.svg"
+      },
+      "quadis-ducati-negro.svg": {
+        "path": "marcas/concesiones/quadis-ducati-negro.svg"
+      }
+    }
+  },
+  "palette": {
+    "blanco": {
+      "hex": "#FFFFFF",
+      "name": "white000"
+    },
+    "negro": {
+      "hex": "#000000",
+      "name": "black000"
+    },
+    "azul_claro": {
+      "hex": "#00B0F0",
+      "name": "blue200 (azul claro VW)"
+    },
+    "azul_oscuro": {
+      "hex": "#001E50",
+      "name": "blue600 (azul oscuro VW)"
+    },
+    "naranja": {
+      "hex": "#EA7C00",
+      "name": "Naranja de contraste (aprox.; Enric, 3-12) para un segundo destacado o el CTA"
+    }
+  },
+  "palette_rules": {
+    "backgrounds": [
+      "azul_oscuro",
+      "blanco",
+      "negro"
+    ],
+    "accent": {
+      "color": "azul_claro",
+      "only_on": [
+        "azul_oscuro",
+        "blanco",
+        "negro"
+      ],
+      "use": "Solo para destacar (chip de oferta, marcador de viñeta, subrayado). Nunca de fondo ni en tramas (Learnings VW)"
+    }
+  },
+  "fonts": [
+    {
+      "family": "VW Head",
+      "weight": 400,
+      "file": "VWHead-Regular.otf"
+    },
+    {
+      "family": "VW Head",
+      "weight": 700,
+      "file": "VWHead-Bold.otf"
+    },
+    {
+      "family": "VW Text",
+      "weight": 400,
+      "file": "VWText-Regular.otf"
+    },
+    {
+      "family": "VW Text",
+      "weight": 700,
+      "file": "VWText-Bold.otf"
+    }
+  ],
+  "logos": {
+    "vw_blanco": {
+      "file": "logo-vw-blanco.svg",
+      "min_width_px": 90
+    },
+    "vw_azul": {
+      "file": "logo-vw-azul.svg",
+      "min_width_px": 90
+    },
+    "quadis_motorsol_blanco": {
+      "file": "quadis-motorsol-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_motorsol_negro": {
+      "file": "quadis-motorsol-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_marza_blanco": {
+      "file": "quadis-marza-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_marza_negro": {
+      "file": "quadis-marza-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_dream_blanco": {
+      "file": "quadis-dream-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_dream_negro": {
+      "file": "quadis-dream-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_auto95_blanco": {
+      "file": "quadis-auto95-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_auto95_negro": {
+      "file": "quadis-auto95-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_andreu_blanco": {
+      "file": "quadis-andreu-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_andreu_negro": {
+      "file": "quadis-andreu-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_armotors_blanco": {
+      "file": "quadis-armotors-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_armotors_negro": {
+      "file": "quadis-armotors-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ibertecno_blanco": {
+      "file": "quadis-ibertecno-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ibertecno_negro": {
+      "file": "quadis-ibertecno-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_landmotors_blanco": {
+      "file": "quadis-landmotors-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_landmotors_negro": {
+      "file": "quadis-landmotors-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_llansa_blanco": {
+      "file": "quadis-llansa-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_llansa_negro": {
+      "file": "quadis-llansa-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_leonauto_blanco": {
+      "file": "quadis-leonauto-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_leonauto_negro": {
+      "file": "quadis-leonauto-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_autolica_blanco": {
+      "file": "quadis-autolica-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_autolica_negro": {
+      "file": "quadis-autolica-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ebro_blanco": {
+      "file": "quadis-ebro-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ebro_negro": {
+      "file": "quadis-ebro-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_gallery_blanco": {
+      "file": "quadis-gallery-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_gallery_negro": {
+      "file": "quadis-gallery-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_british_blanco": {
+      "file": "quadis-british-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_british_negro": {
+      "file": "quadis-british-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_empresas_blanco": {
+      "file": "quadis-empresas-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_empresas_negro": {
+      "file": "quadis-empresas-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_rentacar_blanco": {
+      "file": "quadis-rentacar-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_rentacar_negro": {
+      "file": "quadis-rentacar-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_motostore_blanco": {
+      "file": "quadis-motostore-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_motostore_negro": {
+      "file": "quadis-motostore-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_smart_blanco": {
+      "file": "quadis-smart-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_smart_negro": {
+      "file": "quadis-smart-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_mobikorea_blanco": {
+      "file": "quadis-mobikorea-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_mobikorea_negro": {
+      "file": "quadis-mobikorea-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_asian_blanco": {
+      "file": "quadis-asian-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_asian_negro": {
+      "file": "quadis-asian-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_mitsubishi_blanco": {
+      "file": "quadis-mitsubishi-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_mitsubishi_negro": {
+      "file": "quadis-mitsubishi-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_seguros_blanco": {
+      "file": "quadis-seguros-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_seguros_negro": {
+      "file": "quadis-seguros-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_select_blanco": {
+      "file": "quadis-select-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_select_negro": {
+      "file": "quadis-select-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_munich_blanco": {
+      "file": "quadis-munich-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_munich_negro": {
+      "file": "quadis-munich-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ducati_blanco": {
+      "file": "quadis-ducati-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ducati_negro": {
+      "file": "quadis-ducati-negro.svg",
+      "min_width_px": 220
+    }
+  },
+  "co_branding": [
+    {
+      "brand": "QUADIS Motorsol (concesión)",
+      "height_ratio": 0.63,
+      "gap_ratio": 0.47,
+      "brand_height_w": 0.074,
+      "position": "Solo si el brief pide el logo de concesión o son WOW Days y peticiones globales parecidas (PMax, Social, landing, emails; Enric, 3-12). A la derecha del logo de marca, en la misma línea, centrado en vertical. Primero la marca, después la concesión (Enric, 2-12; patrón de los WOW Days Marzá VW). Medidas de la captura de Enric (WOW Days VW Motorsol, 3-12): logo de marca de unos 80 px de alto visible en 1080 de ancho (brand_height_w 0,074; si el del tema es mayor, el motor lo baja); concesión a 0,63 de ese alto (height_ratio); separación 0,47 × ese alto (gap_ratio). Enric lo había dado de palabra como 45 px y 30 px (0,67). El motor lo aplica (LOGO2_JS); sin logo de marca, la concesión ocupa su sitio",
+      "file": "quadis-motorsol-blanco.svg"
+    }
+  ],
+  "themes": {
+    "oscuro": {
+      "background": "azul_oscuro",
+      "text": "blanco",
+      "headline": "blanco",
+      "bullet_marker": "azul_claro",
+      "chip_background": "azul_claro",
+      "chip_text": "azul_oscuro",
+      "logo": "vw_blanco"
+    },
+    "claro": {
+      "background": "blanco",
+      "text": "azul_oscuro",
+      "headline": "azul_oscuro",
+      "bullet_marker": "azul_claro",
+      "chip_background": "azul_claro",
+      "chip_text": "azul_oscuro",
+      "logo": "vw_azul"
+    }
+  },
+  "typography": {
+    "body": {
+      "family": "VW Text",
+      "weight": 400
+    },
+    "headline": {
+      "family": "VW Head",
+      "weight": 700,
+      "uppercase": false,
+      "line_height": 1.04
+    },
+    "sub": {
+      "family": "VW Text",
+      "weight": 400,
+      "size_px": 38,
+      "line_height": 1.25,
+      "margin_top": 24
+    },
+    "data": {
+      "family": "VW Head",
+      "weight": 700,
+      "size_px": 140,
+      "line_height": 1,
+      "margin_top": 30
+    },
+    "bullets": {
+      "size_px": 32,
+      "line_height": 1.35,
+      "margin_top": 36,
+      "marker_width": 6,
+      "indent": 22,
+      "gap": 22
+    },
+    "chip": {
+      "family": "VW Head",
+      "weight": 700,
+      "size_px": 30,
+      "padding": [
+        14,
+        26
+      ]
+    },
+    "legal": {
+      "family": "VW Text",
+      "weight": 400,
+      "size_px": 22,
+      "line_height": 1.3
+    },
+    "price": {
+      "family": "VW Head",
+      "weight": 700,
+      "size_px": 96,
+      "weight_unit": 400
+    },
+    "quote": {
+      "family": "VW Head",
+      "weight": 700,
+      "size_px": 60,
+      "line_height": 1.2
+    }
+  },
+  "rules": {
+    "headline": {
+      "max_chars": 40,
+      "max_words": 7,
+      "max_lines": 3,
+      "align": "left"
+    },
+    "prohibitions": [
+      "El coche no se genera ni se cambia: sale de la foto oficial (configurador de la marca para VN, foto de la concesión o de quadis.es para VO) con posición, color, llantas, emblemas y matrícula fijos (método coche fijo)",
+      "Ningún precio, cuota ni descuento que no esté en el brief y en la fuente de verdad (guardarraíl de cifras de la Mesa)",
+      "Precio siempre visible: regla de diseño de QUADIS (sin versiones sin texto)",
+      "Sin personas identificables, sin otros coches, sin rótulos ni texto generado por la IA",
+      "El coche nunca en un carril de circulación: aparcado en mirador, explanada o aparcamiento",
+      "Fotos de VO: no recortar el coche (sale entero, tal como lo da la concesión)",
+      "El logo VW no va dentro de la foto tapando partes del coche; sobre imagen, siempre el logo blanco (guía digital §2.7)",
+      "El azul claro solo destaca: nunca fondos ni tramas en azul claro (Learnings VW)",
+      "Sin textos ni logos dibujados dentro de la imagen del coche (guía digital §2.5)"
+    ],
+    "naming": [
+      "Delante del precio: «desde» en vehículo nuevo (VN); en vehículo de ocasión (VO) normalmente «por». Lo marca el brief (Enric, 3-12); la Mesa deja elegir desde, por o nada",
+      "Nombre del modelo tal como lo escribe Volkswagen (T-Roc, ID. Buzz, Taigo, Tiguan)",
+      "Volkswagen entero en el texto; «VW» solo si el brief lo usa"
+    ],
+    "photo_style": [
+      "Fotos del configurador oficial de Volkswagen para VN (coche sin fondo, 360º); para VO la foto de la concesión, entera y sin retocar más que un escalado",
+      "Imágenes limpias: pocos elementos, objetos nítidos, colores vivos, sin filtros (guía digital §2.5)",
+      "Fondos realistas (mirador, ciudad, montaña) con AI MODIFIED; abstractos (estudio, degradado) sin etiqueta",
+      "Tercio inferior oscuro y libre para el texto",
+      "La foto manda: cuando llena la pieza, el color de fondo del tema solo se ve en la banda de texto o si no hay foto (Enric, 3-12)"
+    ],
+    "notes": [
+      "Logo principal: emblema VW (redondo, 2023); logo secundario: la concesión en el logotipo QUADIS + nombre (p. ej. QUADIS Motorsol). Primero la marca, después la concesión",
+      "Validado por Enric (3-12): los temas oscuro y claro como concepto, VW Head Bold en titular y precio, el contraste del azul claro, el chip de color (azul claro con texto azul oscuro, lo habitual), el alto del logo VW y las fotos oficiales",
+      "Color de contraste para un segundo destacado o el CTA: naranja #EA7C00 (aprox.; Enric, 3-12). El azul claro sigue siendo el destacado principal (chip); el naranja, solo cuando haga falta un segundo",
+      "Datos YTD 2026 de QUADIS: el precio total rinde mejor que la cuota (−25 % CPL); fecha límite peor (+29 %)",
+      "Legal de financiación VWFS: texto del brief; si falta, el de «Notas Legales VWFS» de Drive (Guidelines/Volkswagen)",
+      "Logo de concesión: por defecto los anuncios NO lo llevan (Enric, 3-12; Marc tiene que darlo por bueno, pero Enric dice que es un sí), por eso los temas no traen logo2. Solo si el brief lo pide o son WOW Days y peticiones globales parecidas (PMax, Social, landing, emails) la Mesa marca logo_concesion en el encargo y la sesión pone quadis_<concesion>_blanco en el tema oscuro y quadis_<concesion>_negro en el claro. Si esa concesión no tiene logo, la pieza sale sin él y se avisa en notas",
+      "Maquetación, tamaños y distintivos (precio tachado, descuento, sellos DGT…) cambian según la campaña y el brief: los temas y patrones de este pack son la base, no una plantilla cerrada (Enric, 3-12)",
+      "Tema según la foto: oscuro si la foto es oscura, claro si es clara. Si aun así el texto no se lee, degradado del color del fondo a transparente detrás del texto (negro o blanco, según el tema); el patrón hero_overlay ya lo pone (Enric, 3-12)",
+      "Logo de marca: normalmente sí va (Enric, 3-12); en la Mesa se puede quitar en cada encargo"
+    ],
+    "legal_required": true,
+    "legal_min_px": 20
+  },
+  "source_of_truth": [
+    "Brief del ítem de Monday (tablero 255688713) y URL de la oferta en quadis.es"
+  ],
+  "pending": [
+    "Enric: código exacto del naranja de contraste (nos dio #EA7C00 aproximado)",
+    "Enric: dar por buena la muestra con logo de concesión (medidas de su captura de WOW Days: emblema de unos 80 px en 1080, concesión a 0,63, separación 0,47). Sin concesión, el emblema VW sigue a unos 135 px, que él validó",
+    "Marc: dejar en la KB las reglas de precio («desde» en VN, «por» en VO); Enric (3-12) confirma que son así",
+    "Marc: confirmación formal de que los anuncios no llevan logo de concesión salvo brief, WOW Days o peticiones globales (Enric, 3-12: es un sí)"
+  ],
+  "style": {
+    "chip": {
+      "radius": 999
+    },
+    "price": {
+      "shape": "none",
+      "radius": 0
+    }
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "client": "quadis-kia",
+  "name": "QUADIS · Kia (concesión QUADIS ARmotors)",
+  "version": "0.2",
+  "validated": "",
+  "source_manual": "Borrador v0.2 de sb (3-12-2026; revisa el v0.1 del 2-12-2026 con las respuestas de Enric) con el material de Enric en Drive «Material cliente»: logotipo 2021 de Logos/Marcas/Kia (Kia Motors New 2021.ai, vector), tipografía Kia Signature (Tipografias/Kia, OTF). La única guía en Drive es «Kia dealer advertising guidelines» de 2019 (identidad anterior al logotipo de 2021) y no trae colores ni tipografía: remite al Global Communication Manual de Kia. No hay doc de Learnings Kia en Monday. Colores: negro medianoche y blanco de la identidad 2021 (código habitual #05141F, por confirmar). Logo de concesión: Logos/Concesiones/ARmotors (SVG).",
+  "contacts": {
+    "validator": "Enric (diseño) · Marc (criterio)",
+    "response_hours": 24
+  },
+  "kit": {
+    "storage": "sb",
+    "files": {
+      "KiaSignature-Light.otf": {
+        "path": "marcas/quadis-kia/kit_src/KiaSignature-Light.otf"
+      },
+      "KiaSignature-Regular.otf": {
+        "path": "marcas/quadis-kia/kit_src/KiaSignature-Regular.otf"
+      },
+      "KiaSignature-Bold.otf": {
+        "path": "marcas/quadis-kia/kit_src/KiaSignature-Bold.otf"
+      },
+      "logo-kia-blanco.svg": {
+        "path": "marcas/quadis-kia/kit_src/logo-kia-blanco.svg"
+      },
+      "logo-kia-negro.svg": {
+        "path": "marcas/quadis-kia/kit_src/logo-kia-negro.svg"
+      },
+      "quadis-motorsol-blanco.svg": {
+        "path": "marcas/concesiones/quadis-motorsol-blanco.svg"
+      },
+      "quadis-motorsol-negro.svg": {
+        "path": "marcas/concesiones/quadis-motorsol-negro.svg"
+      },
+      "quadis-marza-blanco.svg": {
+        "path": "marcas/concesiones/quadis-marza-blanco.svg"
+      },
+      "quadis-marza-negro.svg": {
+        "path": "marcas/concesiones/quadis-marza-negro.svg"
+      },
+      "quadis-dream-blanco.svg": {
+        "path": "marcas/concesiones/quadis-dream-blanco.svg"
+      },
+      "quadis-dream-negro.svg": {
+        "path": "marcas/concesiones/quadis-dream-negro.svg"
+      },
+      "quadis-auto95-blanco.svg": {
+        "path": "marcas/concesiones/quadis-auto95-blanco.svg"
+      },
+      "quadis-auto95-negro.svg": {
+        "path": "marcas/concesiones/quadis-auto95-negro.svg"
+      },
+      "quadis-andreu-blanco.svg": {
+        "path": "marcas/concesiones/quadis-andreu-blanco.svg"
+      },
+      "quadis-andreu-negro.svg": {
+        "path": "marcas/concesiones/quadis-andreu-negro.svg"
+      },
+      "quadis-armotors-blanco.svg": {
+        "path": "marcas/concesiones/quadis-armotors-blanco.svg"
+      },
+      "quadis-armotors-negro.svg": {
+        "path": "marcas/concesiones/quadis-armotors-negro.svg"
+      },
+      "quadis-ibertecno-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ibertecno-blanco.svg"
+      },
+      "quadis-ibertecno-negro.svg": {
+        "path": "marcas/concesiones/quadis-ibertecno-negro.svg"
+      },
+      "quadis-landmotors-blanco.svg": {
+        "path": "marcas/concesiones/quadis-landmotors-blanco.svg"
+      },
+      "quadis-landmotors-negro.svg": {
+        "path": "marcas/concesiones/quadis-landmotors-negro.svg"
+      },
+      "quadis-llansa-blanco.svg": {
+        "path": "marcas/concesiones/quadis-llansa-blanco.svg"
+      },
+      "quadis-llansa-negro.svg": {
+        "path": "marcas/concesiones/quadis-llansa-negro.svg"
+      },
+      "quadis-leonauto-blanco.svg": {
+        "path": "marcas/concesiones/quadis-leonauto-blanco.svg"
+      },
+      "quadis-leonauto-negro.svg": {
+        "path": "marcas/concesiones/quadis-leonauto-negro.svg"
+      },
+      "quadis-autolica-blanco.svg": {
+        "path": "marcas/concesiones/quadis-autolica-blanco.svg"
+      },
+      "quadis-autolica-negro.svg": {
+        "path": "marcas/concesiones/quadis-autolica-negro.svg"
+      },
+      "quadis-ebro-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ebro-blanco.svg"
+      },
+      "quadis-ebro-negro.svg": {
+        "path": "marcas/concesiones/quadis-ebro-negro.svg"
+      },
+      "quadis-gallery-blanco.svg": {
+        "path": "marcas/concesiones/quadis-gallery-blanco.svg"
+      },
+      "quadis-gallery-negro.svg": {
+        "path": "marcas/concesiones/quadis-gallery-negro.svg"
+      },
+      "quadis-british-blanco.svg": {
+        "path": "marcas/concesiones/quadis-british-blanco.svg"
+      },
+      "quadis-british-negro.svg": {
+        "path": "marcas/concesiones/quadis-british-negro.svg"
+      },
+      "quadis-empresas-blanco.svg": {
+        "path": "marcas/concesiones/quadis-empresas-blanco.svg"
+      },
+      "quadis-empresas-negro.svg": {
+        "path": "marcas/concesiones/quadis-empresas-negro.svg"
+      },
+      "quadis-rentacar-blanco.svg": {
+        "path": "marcas/concesiones/quadis-rentacar-blanco.svg"
+      },
+      "quadis-rentacar-negro.svg": {
+        "path": "marcas/concesiones/quadis-rentacar-negro.svg"
+      },
+      "quadis-motostore-blanco.svg": {
+        "path": "marcas/concesiones/quadis-motostore-blanco.svg"
+      },
+      "quadis-motostore-negro.svg": {
+        "path": "marcas/concesiones/quadis-motostore-negro.svg"
+      },
+      "quadis-smart-blanco.svg": {
+        "path": "marcas/concesiones/quadis-smart-blanco.svg"
+      },
+      "quadis-smart-negro.svg": {
+        "path": "marcas/concesiones/quadis-smart-negro.svg"
+      },
+      "quadis-mobikorea-blanco.svg": {
+        "path": "marcas/concesiones/quadis-mobikorea-blanco.svg"
+      },
+      "quadis-mobikorea-negro.svg": {
+        "path": "marcas/concesiones/quadis-mobikorea-negro.svg"
+      },
+      "quadis-asian-blanco.svg": {
+        "path": "marcas/concesiones/quadis-asian-blanco.svg"
+      },
+      "quadis-asian-negro.svg": {
+        "path": "marcas/concesiones/quadis-asian-negro.svg"
+      },
+      "quadis-mitsubishi-blanco.svg": {
+        "path": "marcas/concesiones/quadis-mitsubishi-blanco.svg"
+      },
+      "quadis-mitsubishi-negro.svg": {
+        "path": "marcas/concesiones/quadis-mitsubishi-negro.svg"
+      },
+      "quadis-seguros-blanco.svg": {
+        "path": "marcas/concesiones/quadis-seguros-blanco.svg"
+      },
+      "quadis-seguros-negro.svg": {
+        "path": "marcas/concesiones/quadis-seguros-negro.svg"
+      },
+      "quadis-select-blanco.svg": {
+        "path": "marcas/concesiones/quadis-select-blanco.svg"
+      },
+      "quadis-select-negro.svg": {
+        "path": "marcas/concesiones/quadis-select-negro.svg"
+      },
+      "quadis-munich-blanco.svg": {
+        "path": "marcas/concesiones/quadis-munich-blanco.svg"
+      },
+      "quadis-munich-negro.svg": {
+        "path": "marcas/concesiones/quadis-munich-negro.svg"
+      },
+      "quadis-ducati-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ducati-blanco.svg"
+      },
+      "quadis-ducati-negro.svg": {
+        "path": "marcas/concesiones/quadis-ducati-negro.svg"
+      }
+    }
+  },
+  "palette": {
+    "negro_medianoche": {
+      "hex": "#05141F",
+      "name": "Midnight Black (por confirmar con el manual Kia 2021)"
+    },
+    "blanco": {
+      "hex": "#FFFFFF",
+      "name": "Polar White"
+    },
+    "gris_oscuro": {
+      "hex": "#37434F",
+      "name": "Gris oscuro Kia (aprox.; por confirmar)"
+    },
+    "gris_claro": {
+      "hex": "#E4E6E8",
+      "name": "Gris claro (aprox.; por confirmar)"
+    }
+  },
+  "palette_rules": {
+    "backgrounds": [
+      "negro_medianoche",
+      "blanco",
+      "gris_claro"
+    ],
+    "accent": {
+      "color": "blanco",
+      "only_on": [
+        "negro_medianoche",
+        "gris_oscuro"
+      ],
+      "use": "Chip blanco con texto negro medianoche sobre oscuro; negro medianoche con texto blanco sobre claro. Sin rojo hasta confirmar el código 2021"
+    }
+  },
+  "fonts": [
+    {
+      "family": "Kia Signature",
+      "weight": 300,
+      "file": "KiaSignature-Light.otf"
+    },
+    {
+      "family": "Kia Signature",
+      "weight": 400,
+      "file": "KiaSignature-Regular.otf"
+    },
+    {
+      "family": "Kia Signature",
+      "weight": 700,
+      "file": "KiaSignature-Bold.otf",
+      "force_bold": true
+    }
+  ],
+  "logos": {
+    "kia_blanco": {
+      "file": "logo-kia-blanco.svg",
+      "min_width_px": 110
+    },
+    "kia_negro": {
+      "file": "logo-kia-negro.svg",
+      "min_width_px": 110
+    },
+    "quadis_motorsol_blanco": {
+      "file": "quadis-motorsol-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_motorsol_negro": {
+      "file": "quadis-motorsol-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_marza_blanco": {
+      "file": "quadis-marza-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_marza_negro": {
+      "file": "quadis-marza-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_dream_blanco": {
+      "file": "quadis-dream-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_dream_negro": {
+      "file": "quadis-dream-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_auto95_blanco": {
+      "file": "quadis-auto95-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_auto95_negro": {
+      "file": "quadis-auto95-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_andreu_blanco": {
+      "file": "quadis-andreu-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_andreu_negro": {
+      "file": "quadis-andreu-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_armotors_blanco": {
+      "file": "quadis-armotors-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_armotors_negro": {
+      "file": "quadis-armotors-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ibertecno_blanco": {
+      "file": "quadis-ibertecno-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ibertecno_negro": {
+      "file": "quadis-ibertecno-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_landmotors_blanco": {
+      "file": "quadis-landmotors-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_landmotors_negro": {
+      "file": "quadis-landmotors-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_llansa_blanco": {
+      "file": "quadis-llansa-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_llansa_negro": {
+      "file": "quadis-llansa-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_leonauto_blanco": {
+      "file": "quadis-leonauto-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_leonauto_negro": {
+      "file": "quadis-leonauto-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_autolica_blanco": {
+      "file": "quadis-autolica-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_autolica_negro": {
+      "file": "quadis-autolica-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ebro_blanco": {
+      "file": "quadis-ebro-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ebro_negro": {
+      "file": "quadis-ebro-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_gallery_blanco": {
+      "file": "quadis-gallery-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_gallery_negro": {
+      "file": "quadis-gallery-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_british_blanco": {
+      "file": "quadis-british-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_british_negro": {
+      "file": "quadis-british-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_empresas_blanco": {
+      "file": "quadis-empresas-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_empresas_negro": {
+      "file": "quadis-empresas-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_rentacar_blanco": {
+      "file": "quadis-rentacar-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_rentacar_negro": {
+      "file": "quadis-rentacar-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_motostore_blanco": {
+      "file": "quadis-motostore-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_motostore_negro": {
+      "file": "quadis-motostore-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_smart_blanco": {
+      "file": "quadis-smart-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_smart_negro": {
+      "file": "quadis-smart-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_mobikorea_blanco": {
+      "file": "quadis-mobikorea-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_mobikorea_negro": {
+      "file": "quadis-mobikorea-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_asian_blanco": {
+      "file": "quadis-asian-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_asian_negro": {
+      "file": "quadis-asian-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_mitsubishi_blanco": {
+      "file": "quadis-mitsubishi-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_mitsubishi_negro": {
+      "file": "quadis-mitsubishi-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_seguros_blanco": {
+      "file": "quadis-seguros-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_seguros_negro": {
+      "file": "quadis-seguros-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_select_blanco": {
+      "file": "quadis-select-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_select_negro": {
+      "file": "quadis-select-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_munich_blanco": {
+      "file": "quadis-munich-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_munich_negro": {
+      "file": "quadis-munich-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ducati_blanco": {
+      "file": "quadis-ducati-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ducati_negro": {
+      "file": "quadis-ducati-negro.svg",
+      "min_width_px": 220
+    }
+  },
+  "co_branding": [
+    {
+      "brand": "QUADIS ARmotors (concesión)",
+      "height_ratio": 0.63,
+      "gap_ratio": 0.47,
+      "brand_height_w": 0.074,
+      "position": "Solo si el brief pide el logo de concesión o son WOW Days y peticiones globales parecidas (PMax, Social, landing, emails; Enric, 3-12). A la derecha del logo de marca, en la misma línea, centrado en vertical. Primero la marca, después la concesión (Enric, 2-12; patrón de los WOW Days Marzá VW). Medidas de la captura de Enric (WOW Days VW Motorsol, 3-12): logo de marca de unos 80 px de alto visible en 1080 de ancho (brand_height_w 0,074; si el del tema es mayor, el motor lo baja); concesión a 0,63 de ese alto (height_ratio); separación 0,47 × ese alto (gap_ratio). Enric lo había dado de palabra como 45 px y 30 px (0,67). El motor lo aplica (LOGO2_JS); sin logo de marca, la concesión ocupa su sitio. Dos logotipos de texto: misma altura de mayúsculas",
+      "file": "quadis-armotors-blanco.svg"
+    }
+  ],
+  "themes": {
+    "oscuro": {
+      "background": "negro_medianoche",
+      "text": "blanco",
+      "headline": "blanco",
+      "bullet_marker": "blanco",
+      "chip_background": "blanco",
+      "chip_text": "negro_medianoche",
+      "logo": "kia_blanco"
+    },
+    "claro": {
+      "background": "blanco",
+      "text": "negro_medianoche",
+      "headline": "negro_medianoche",
+      "bullet_marker": "negro_medianoche",
+      "chip_background": "negro_medianoche",
+      "chip_text": "blanco",
+      "logo": "kia_negro"
+    }
+  },
+  "typography": {
+    "body": {
+      "family": "Kia Signature",
+      "weight": 400
+    },
+    "headline": {
+      "family": "Kia Signature",
+      "weight": 700,
+      "uppercase": false,
+      "line_height": 1.04
+    },
+    "sub": {
+      "family": "Kia Signature",
+      "weight": 400,
+      "size_px": 38,
+      "line_height": 1.25,
+      "margin_top": 24
+    },
+    "data": {
+      "family": "Kia Signature",
+      "weight": 700,
+      "size_px": 140,
+      "line_height": 1,
+      "margin_top": 30
+    },
+    "bullets": {
+      "size_px": 32,
+      "line_height": 1.35,
+      "margin_top": 36,
+      "marker_width": 6,
+      "indent": 22,
+      "gap": 22
+    },
+    "chip": {
+      "family": "Kia Signature",
+      "weight": 700,
+      "size_px": 30,
+      "padding": [
+        14,
+        26
+      ]
+    },
+    "legal": {
+      "family": "Kia Signature",
+      "weight": 400,
+      "size_px": 22,
+      "line_height": 1.3
+    },
+    "price": {
+      "family": "Kia Signature",
+      "weight": 700,
+      "size_px": 96,
+      "weight_unit": 400
+    },
+    "quote": {
+      "family": "Kia Signature",
+      "weight": 700,
+      "size_px": 60,
+      "line_height": 1.2
+    }
+  },
+  "rules": {
+    "headline": {
+      "max_chars": 40,
+      "max_words": 7,
+      "max_lines": 3,
+      "align": "left"
+    },
+    "prohibitions": [
+      "El coche no se genera ni se cambia: sale de la foto oficial (configurador de la marca para VN, foto de la concesión o de quadis.es para VO) con posición, color, llantas, emblemas y matrícula fijos (método coche fijo)",
+      "Ningún precio, cuota ni descuento que no esté en el brief y en la fuente de verdad (guardarraíl de cifras de la Mesa)",
+      "Precio siempre visible: regla de diseño de QUADIS (sin versiones sin texto)",
+      "Sin personas identificables, sin otros coches, sin rótulos ni texto generado por la IA",
+      "El coche nunca en un carril de circulación: aparcado en mirador, explanada o aparcamiento",
+      "Fotos de VO: no recortar el coche (sale entero, tal como lo da la concesión)",
+      "El logotipo Kia es el de 2021 (letras unidas, sin óvalo): no usar el óvalo «KIA» antiguo de la guía 2019",
+      "Coches enteros en el encuadre"
+    ],
+    "naming": [
+      "Kia (no KIA ni Kia Motors) en texto; modelos como los escribe Kia (Sportage, EV3, Picanto, Niro)",
+      "«Desde» delante de todo precio"
+    ],
+    "photo_style": [
+      "Fotos del configurador oficial de Kia para VN; para VO la foto de la concesión",
+      "Fondos limpios, reales o de estudio; sin manual 2021 no aplicamos estilo de fondo propio de la marca"
+    ],
+    "notes": [
+      "NO VALE EL PATRÓN COMÚN (Enric, 3-12): Kia tiene zonas fijas que se replican siempre, sin margen para proponer otra cosa: misma ubicación de H1, H2, H3, H4, precio y legal (sus PSD en Drive, carpeta de PSD de ARmotors). Por eso Kia no pasa por el motor de ai-creatives: se compone con su plantilla fija, scripts/fondos/plantilla_kia.py (sb, 3-12), medida píxel a píxel en las piezas reales del Sportage (noviembre 2026, 1:1 y Reel) y del Seltos (agosto 2026); coincide con ellas a 2-3 px. Formatos de las piezas Kia: 1:1 y 9:16. Los temas, la tipografía y la maqueta de este pack solo los usa la ficha; el encargo usa la plantilla",
+      "Plantilla Kia (medidas a 1080 px de ancho): título a 62 px del borde, «Nuevo» en fino y el modelo en negrita con punto final, 86 px en dos líneas (Sportage) o 92 px si cabe en una (Seltos); versión en fino a 44 px debajo; etiqueta AI arriba a la derecha a la altura del título. Abajo, apoyado en el borde: legal justificado a 20 px (interlínea 25; si es largo baja hasta 14 px y, si aun así pisa el título, se avisa para hacer pieza de legal aparte, como en el Stonic), raya blanca 28 px por encima, logotipo Kia blanco de 350 px con «Movement that inspires» debajo (fino, mismo ancho) y a la derecha el bloque del precio centrado con el logo: texto antes en fino («Condúcelo desde:» a 22 px; «Desde» o «Por» a 32 px), precio a 78 px en negrita (o fino si el encargo lo pide, como en el Seltos) con «€/mes.» más pequeño, y una línea debajo opcional («En 48 meses.»). Degradado oscuro abajo. En 9:16 es la misma composición 181 px más abajo, y la foto se oscurece hasta casi negro por debajo (como el Reel del Sportage). En 4:5 el título va arriba y el bloque se apoya abajo. La foto se encuadra para que el coche (unos 780 px de ancho) quede entre la versión y el logo",
+      "Manual: el de Drive (guía de publicidad de concesionarios 2019) es el último que hay, así que vale ese (Enric, 3-12)",
+      "Kia Signature es la tipografía corporativa de todos los textos: unos en negrita y otros no (Enric, 3-12)",
+      "Logo principal: logotipo Kia (blanco sobre oscuro, negro sobre claro). Logo de concesión, solo si lo pide el brief",
+      "La guía 2019 pedía el precio en una caja (gris oscuro, blanca o roja); las piezas actuales ya no la usan y la plantilla sigue a las piezas",
+      "Distintivo DGT (pegatina ECO, CERO…): la plantilla lo admite debajo de la etiqueta AI si el encargo trae la imagen; aún no lo pide la Mesa",
+      "Logo de concesión: la plantilla aún no lo lleva. Si el brief lo pide (WOW Days), pieza de diseño",
+      "KiaSignature-Bold.otf declara peso 600: se fuerza a 700 al convertir (force_bold)",
+      "Logo de concesión: por defecto los anuncios NO lo llevan (Enric, 3-12; Marc tiene que darlo por bueno, pero Enric dice que es un sí), por eso los temas no traen logo2. Solo si el brief lo pide o son WOW Days y peticiones globales parecidas (PMax, Social, landing, emails) la Mesa marca logo_concesion en el encargo y la sesión pone quadis_<concesion>_blanco en el tema oscuro y quadis_<concesion>_negro en el claro. Si esa concesión no tiene logo, la pieza sale sin él y se avisa en notas",
+      "Maquetación, tamaños y distintivos (precio tachado, descuento, sellos DGT…) cambian según la campaña y el brief: los temas y patrones de este pack son la base, no una plantilla cerrada (Enric, 3-12)",
+      "Tema según la foto: oscuro si la foto es oscura, claro si es clara. Si aun así el texto no se lee, degradado del color del fondo a transparente detrás del texto (negro o blanco, según el tema); el patrón hero_overlay ya lo pone (Enric, 3-12)",
+      "Logo de marca: normalmente sí va (Enric, 3-12); en la Mesa se puede quitar en cada encargo"
+    ],
+    "legal_required": true,
+    "legal_min_px": 20
+  },
+  "source_of_truth": [
+    "Brief del ítem de Monday (tablero 255688713) y URL de la oferta en quadis.es"
+  ],
+  "pending": [
+    "Enric: revisar la plantilla de Kia con un encargo real (muestras en marcas/quadis-kia/muestra_1x1.png y muestra_9x16.png). Tomamos el Sportage de noviembre como referencia; el Seltos de agosto tenía el precio en fino y «Desde» más grande, y la plantilla lo admite",
+    "Enric: ¿dónde va el logo de concesión en Kia cuando el brief lo pida (WOW Days)? La plantilla aún no lo lleva",
+    "Enric: distintivo DGT (ECO, CERO…): ¿va siempre que el coche lo tenga? Si es así, la Mesa tiene que pedirlo en el encargo",
+    "Colores: la plantilla solo usa blanco y degradado negro; los grises de este pack (aproximados) solo salen en la ficha",
+    "Marc: validar reglas y naming; no hay Learnings Kia en Monday",
+    "Marc: confirmación formal de que los anuncios no llevan logo de concesión salvo brief, WOW Days o peticiones globales (Enric, 3-12: es un sí)"
+  ],
+  "style": {
+    "chip": {
+      "radius": 999
+    },
+    "price": {
+      "shape": "none",
+      "radius": 0
+    }
+  }
+}

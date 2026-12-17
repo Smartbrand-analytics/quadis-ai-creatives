@@ -1,0 +1,641 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "ai-creatives/brand_pack.schema.json",
+ "title": "AI Creatives · Brand pack",
+ "description": "Todo lo propio de un cliente. El motor no conoce a ningún cliente: lo lee todo de aquí.",
+ "type": "object",
+ "required": [
+  "client",
+  "name",
+  "version",
+  "kit",
+  "palette",
+  "fonts",
+  "logos",
+  "themes",
+  "typography",
+  "rules"
+ ],
+ "additionalProperties": false,
+ "$defs": {
+  "colorRef": {
+   "type": "string",
+   "description": "Clave de la paleta (no un hex suelto)"
+  },
+  "textStyle": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "family": {
+     "type": "string"
+    },
+    "weight": {
+     "type": "integer"
+    },
+    "size_px": {
+     "type": "number"
+    },
+    "line_height": {
+     "type": "number"
+    },
+    "letter_spacing": {
+     "type": "string"
+    },
+    "uppercase": {
+     "type": "boolean"
+    },
+    "margin_top": {
+     "type": "number"
+    },
+    "marker_width": {
+     "type": "number",
+     "description": "bullets: grosor de la barra"
+    },
+    "indent": {
+     "type": "number",
+     "description": "bullets: sangría tras la barra"
+    },
+    "gap": {
+     "type": "number",
+     "description": "bullets: separación entre bullets"
+    },
+    "padding": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "description": "chip: [vertical, horizontal]"
+    },
+    "weight_unit": {
+     "type": "integer"
+    }
+   }
+  },
+  "box": {
+   "type": "object",
+   "description": "Posición absoluta en px dentro del lienzo. Se usan solo las claves presentes.",
+   "properties": {
+    "left": {
+     "type": "number"
+    },
+    "right": {
+     "type": "number"
+    },
+    "top": {
+     "type": "number"
+    },
+    "bottom": {
+     "type": "number"
+    },
+    "width": {
+     "type": "number"
+    },
+    "height": {
+     "type": "number"
+    }
+   },
+   "additionalProperties": false
+  },
+  "variant": {
+   "type": "object",
+   "required": [
+    "logo",
+    "column",
+    "headline_px"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "photo": {
+     "$ref": "#/$defs/box",
+     "description": "Marco de foto. Sin él, la variante es solo texto."
+    },
+    "logo": {
+     "allOf": [
+      {
+       "$ref": "#/$defs/box"
+      }
+     ],
+     "description": "Posición y ancho del logo"
+    },
+    "column": {
+     "$ref": "#/$defs/box",
+     "description": "Columna de texto (titular, subtítulo, dato, bullets)"
+    },
+    "chip": {
+     "$ref": "#/$defs/box"
+    },
+    "headline_px": {
+     "type": "number"
+    },
+    "sub_px": {
+     "type": "number"
+    },
+    "bullet_px": {
+     "type": "number"
+    },
+    "legal": {
+     "$ref": "#/$defs/box",
+     "description": "Caja del texto legal (obligatoria si alguna pieza lleva legal)"
+    }
+   }
+  }
+ },
+ "properties": {
+  "client": {
+   "type": "string",
+   "pattern": "^[a-z0-9-]+$",
+   "description": "Slug del cliente"
+  },
+  "name": {
+   "type": "string"
+  },
+  "version": {
+   "type": "string"
+  },
+  "validated": {
+   "type": "string",
+   "description": "Fecha (YYYY-MM-DD) en que el cliente aprobó el brand pack, o vacío"
+  },
+  "source_manual": {
+   "type": "string",
+   "description": "Manual de marca del que sale este brand pack"
+  },
+  "contacts": {
+   "type": "object",
+   "properties": {
+    "validator": {
+     "type": "string"
+    },
+    "response_hours": {
+     "type": "number"
+    }
+   }
+  },
+  "kit": {
+   "type": "object",
+   "required": [
+    "files"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "storage": {
+     "enum": [
+      "sb",
+      "client_link"
+     ],
+     "description": "client_link = se descarga de un enlace del cliente (riesgo: puede cerrarlo)"
+    },
+    "files": {
+     "type": "object",
+     "description": "nombre de archivo → origen. Se descarga a clientes/<client>/kit/",
+     "additionalProperties": {
+      "type": "object",
+      "oneOf": [
+       {
+        "required": [
+         "drive_id"
+        ]
+       },
+       {
+        "required": [
+         "url"
+        ]
+       },
+       {
+        "required": [
+         "path"
+        ]
+       }
+      ],
+      "properties": {
+       "drive_id": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  },
+  "palette": {
+   "type": "object",
+   "description": "clave → color oficial",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "hex"
+    ],
+    "properties": {
+     "hex": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+     },
+     "pantone": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "palette_rules": {
+   "type": "object",
+   "properties": {
+    "backgrounds": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/colorRef"
+     }
+    },
+    "texture_only": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/colorRef"
+     }
+    },
+    "accent": {
+     "type": "object",
+     "properties": {
+      "color": {
+       "$ref": "#/$defs/colorRef"
+      },
+      "only_on": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/colorRef"
+       }
+      },
+      "use": {
+       "type": "string"
+      }
+     }
+    },
+    "priority": {
+     "type": "string"
+    }
+   }
+  },
+  "fonts": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "family",
+     "weight",
+     "file"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "family": {
+      "type": "string"
+     },
+     "weight": {
+      "type": "integer"
+     },
+     "style": {
+      "enum": [
+       "normal",
+       "italic"
+      ]
+     },
+     "file": {
+      "type": "string",
+      "description": "Archivo del kit"
+     },
+     "force_bold": {
+      "type": "boolean",
+      "description": "La fuente declara mal su peso (p. ej. Bold con 400): se corrige al convertir"
+     },
+     "missing_glyphs": {
+      "type": "string",
+      "description": "Aviso: caracteres que el archivo no trae"
+     }
+    }
+   }
+  },
+  "logos": {
+   "type": "object",
+   "description": "versión → archivo. Al menos una versión para fondo oscuro o claro.",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "file"
+    ],
+    "properties": {
+     "file": {
+      "type": "string"
+     },
+     "trim_with": {
+      "type": "string",
+      "description": "Archivo con la misma forma y contraste visible para calcular el recorte (p. ej. la versión clara de un logo blanco)"
+     },
+     "min_width_px": {
+      "type": "number"
+     }
+    }
+   }
+  },
+  "co_branding": {
+   "type": "array",
+   "description": "Logos de otras marcas que conviven con el del cliente",
+   "items": {
+    "type": "object",
+    "required": [
+     "brand"
+    ],
+    "properties": {
+     "brand": {
+      "type": "string"
+     },
+     "height_ratio": {
+      "type": "number",
+      "description": "Alto relativo al logo del cliente"
+     },
+     "gap_ratio": {
+      "type": "number",
+      "description": "QUADIS: separación entre el logo del cliente y este, en veces el alto visible del logo del cliente"
+     },
+     "brand_height_w": {
+      "type": "number",
+      "description": "QUADIS: alto visible máximo del logo del cliente cuando va con este, en fracción del ancho del lienzo"
+     },
+     "position": {
+      "type": "string"
+     },
+     "file": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "themes": {
+   "type": "object",
+   "description": "Combinaciones de color permitidas por el manual. Cada pieza elige una.",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "background",
+     "text",
+     "headline"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "background": {
+      "$ref": "#/$defs/colorRef"
+     },
+     "text": {
+      "$ref": "#/$defs/colorRef"
+     },
+     "headline": {
+      "$ref": "#/$defs/colorRef"
+     },
+     "bullet_marker": {
+      "$ref": "#/$defs/colorRef"
+     },
+     "chip_background": {
+      "$ref": "#/$defs/colorRef"
+     },
+     "chip_text": {
+      "$ref": "#/$defs/colorRef"
+     },
+     "logo": {
+      "type": "string",
+      "description": "Clave de logos (logo de marca). QUADIS: puede faltar si la pieza va sin logo de marca"
+     },
+     "logo2": {
+      "type": "string",
+      "description": "Logo secundario (concesión, partner, acreditación) para este tema"
+     }
+    }
+   }
+  },
+  "typography": {
+   "type": "object",
+   "required": [
+    "body",
+    "headline"
+   ],
+   "properties": {
+    "body": {
+     "$ref": "#/$defs/textStyle"
+    },
+    "headline": {
+     "$ref": "#/$defs/textStyle"
+    },
+    "sub": {
+     "$ref": "#/$defs/textStyle"
+    },
+    "data": {
+     "$ref": "#/$defs/textStyle"
+    },
+    "bullets": {
+     "$ref": "#/$defs/textStyle"
+    },
+    "chip": {
+     "$ref": "#/$defs/textStyle"
+    },
+    "legal": {
+     "$ref": "#/$defs/textStyle",
+     "description": "Texto legal: size_px, line_height, weight"
+    },
+    "price": {
+     "$ref": "#/$defs/textStyle",
+     "description": "Precio: family, weight, size_px (los patrones lo escalan), weight_unit"
+    },
+    "quote": {
+     "$ref": "#/$defs/textStyle",
+     "description": "Cita (patrón quote)"
+    }
+   }
+  },
+  "layouts": {
+   "type": "object",
+   "description": "Retículas a medida, solo si el manual del cliente impone una. Lo normal es no definirlas y usar los patrones del core",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "canvas",
+     "variants"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "canvas": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "placement": {
+      "type": "string",
+      "description": "Ubicación en plataforma (feed, stories…)"
+     },
+     "safe_zones": {
+      "type": "object",
+      "description": "Márgenes en px donde no puede ir nada crítico (logo, texto, chip)",
+      "properties": {
+       "top": {
+        "type": "number"
+       },
+       "bottom": {
+        "type": "number"
+       },
+       "left": {
+        "type": "number"
+       },
+       "right": {
+        "type": "number"
+       }
+      }
+     },
+     "variants": {
+      "type": "object",
+      "description": "with_photo y/o no_photo",
+      "properties": {
+       "with_photo": {
+        "$ref": "#/$defs/variant"
+       },
+       "no_photo": {
+        "$ref": "#/$defs/variant"
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   }
+  },
+  "rules": {
+   "type": "object",
+   "required": [
+    "headline",
+    "prohibitions"
+   ],
+   "properties": {
+    "headline": {
+     "type": "object",
+     "properties": {
+      "max_chars": {
+       "type": "integer"
+      },
+      "max_words": {
+       "type": "integer"
+      },
+      "max_lines": {
+       "type": "integer"
+      },
+      "align": {
+       "type": "string"
+      }
+     }
+    },
+    "prohibitions": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Mandan sobre cualquier petición. Primera regla del QA."
+    },
+    "naming": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Cómo se nombra (y cómo no) la marca y sus productos"
+    },
+    "photo_style": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "legal_required": {
+     "oneOf": [
+      {
+       "type": "boolean"
+      },
+      {
+       "enum": [
+        "always"
+       ]
+      }
+     ],
+     "description": "true: toda pieza con precio o cifra de coste (€, %) debe llevar legal (crédito al consumo, Ley 16/2011). \"always\": toda pieza con texto"
+    },
+    "legal_min_px": {
+     "type": "number",
+     "description": "Tamaño mínimo del texto legal en px del lienzo"
+    },
+    "patterns_excluded": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Patrones del core que el manual del cliente no permite (p. ej. hero_overlay si prohíbe texto sobre foto)"
+    },
+    "brand_logo_default": {
+     "type": "boolean",
+     "description": "QUADIS: si las piezas llevan el logo de marca por defecto (la Mesa lo puede cambiar en cada encargo). Si falta, sí"
+    }
+   }
+  },
+  "source_of_truth": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "URLs contra las que se verifican cifras"
+  },
+  "pending": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Lo que falta confirmar con el cliente"
+  },
+  "style": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "Estilo con el que el motor viste los patrones del core",
+   "properties": {
+    "chip": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "radius": {
+       "type": "number"
+      }
+     }
+    },
+    "price": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "shape": {
+       "enum": [
+        "none",
+        "pill"
+       ]
+      },
+      "radius": {
+       "type": "number"
+      }
+     }
+    }
+   }
+  }
+ }
+}

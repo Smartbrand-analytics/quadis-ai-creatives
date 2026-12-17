@@ -1,0 +1,286 @@
+{
+  "_que_es": "Logos de concesión comunes a todos los packs (marcas/concesiones/quadis-<clave>-blanco|negro.svg, de Drive Material cliente › Logos › Concesiones › RGB › SVG, horizontal Pos/Neg). La Mesa escribe la clave en el encargo (campo concesion) a partir de la etiqueta de Monday o de la cuenta; solo si el encargo pide el logo de concesión (logo_concesion; por defecto no), la sesión de encargos pone logo2 = quadis_<clave>_blanco (tema oscuro) o _negro (tema claro).",
+  "concesiones": {
+    "motorsol": {
+      "nombre": "QUADIS Motorsol",
+      "monday": [
+        "Motorsol VW",
+        "Motorsol Audi",
+        "Motorsol Global"
+      ],
+      "cuentas": [
+        "Motorsol"
+      ],
+      "blanco": "quadis-motorsol-blanco.svg",
+      "negro": "quadis-motorsol-negro.svg"
+    },
+    "marza": {
+      "nombre": "QUADIS Marzá",
+      "monday": [
+        "Marzá"
+      ],
+      "cuentas": [
+        "Marzá Social Media"
+      ],
+      "blanco": "quadis-marza-blanco.svg",
+      "negro": "quadis-marza-negro.svg"
+    },
+    "dream": {
+      "nombre": "QUADIS Dream",
+      "monday": [
+        "BYD CAT",
+        "BYD Global"
+      ],
+      "cuentas": [
+        "BYD Quadis Dream"
+      ],
+      "blanco": "quadis-dream-blanco.svg",
+      "negro": "quadis-dream-negro.svg"
+    },
+    "auto95": {
+      "nombre": "QUADIS Auto 95",
+      "monday": [
+        "Auto 95"
+      ],
+      "cuentas": [
+        "Auto 95 SM"
+      ],
+      "blanco": "quadis-auto95-blanco.svg",
+      "negro": "quadis-auto95-negro.svg"
+    },
+    "andreu": {
+      "nombre": "QUADIS Andreu",
+      "monday": [
+        "QUADIS Andreu"
+      ],
+      "cuentas": [
+        "QUADIS Andreu"
+      ],
+      "blanco": "quadis-andreu-blanco.svg",
+      "negro": "quadis-andreu-negro.svg"
+    },
+    "armotors": {
+      "nombre": "QUADIS ARmotors",
+      "monday": [
+        "ARmotors BCN",
+        "ARmotors TGN",
+        "ARmotors BCN + TGN"
+      ],
+      "cuentas": [
+        "AR Motors"
+      ],
+      "blanco": "quadis-armotors-blanco.svg",
+      "negro": "quadis-armotors-negro.svg"
+    },
+    "ibertecno": {
+      "nombre": "QUADIS Ibertecno",
+      "monday": [
+        "Ibertecno BCN",
+        "Ibertecno BCN + Valencia",
+        "Ibertecno Valencia (Center Auto)"
+      ],
+      "cuentas": [
+        "Ibertecno",
+        "Center Auto (SM)"
+      ],
+      "blanco": "quadis-ibertecno-blanco.svg",
+      "negro": "quadis-ibertecno-negro.svg"
+    },
+    "landmotors": {
+      "nombre": "QUADIS Landmotors",
+      "monday": [
+        "Land Motors"
+      ],
+      "cuentas": [
+        "Land Motors"
+      ],
+      "blanco": "quadis-landmotors-blanco.svg",
+      "negro": "quadis-landmotors-negro.svg"
+    },
+    "llansa": {
+      "nombre": "QUADIS Llansá",
+      "monday": [
+        "Motor Llansà"
+      ],
+      "cuentas": [
+        "Motor Llansà"
+      ],
+      "blanco": "quadis-llansa-blanco.svg",
+      "negro": "quadis-llansa-negro.svg"
+    },
+    "leonauto": {
+      "nombre": "QUADIS Leonauto",
+      "monday": [
+        "Leonauto"
+      ],
+      "cuentas": [
+        "Leonauto"
+      ],
+      "blanco": "quadis-leonauto-blanco.svg",
+      "negro": "quadis-leonauto-negro.svg"
+    },
+    "autolica": {
+      "nombre": "QUADIS Autolica",
+      "monday": [
+        "QUADIS Autolica"
+      ],
+      "cuentas": [
+        "Autolica"
+      ],
+      "blanco": "quadis-autolica-blanco.svg",
+      "negro": "quadis-autolica-negro.svg"
+    },
+    "ebro": {
+      "nombre": "QUADIS EBRO",
+      "monday": [
+        "EBRO"
+      ],
+      "cuentas": [
+        "QUADIS Ebro"
+      ],
+      "nota": "logo apilado (EBRO sobre QUADIS), no horizontal",
+      "blanco": "quadis-ebro-blanco.svg",
+      "negro": "quadis-ebro-negro.svg"
+    },
+    "gallery": {
+      "nombre": "QUADIS Gallery",
+      "monday": [
+        "Cars Gallery",
+        "Motorsol Gallery"
+      ],
+      "cuentas": [
+        "Cars Gallery Barcelona",
+        "Motorsol Gallery SM",
+        "QUADIS Gallery - Motorsol"
+      ],
+      "blanco": "quadis-gallery-blanco.svg",
+      "negro": "quadis-gallery-negro.svg"
+    },
+    "british": {
+      "nombre": "QUADIS British",
+      "monday": [
+        "British Motors"
+      ],
+      "cuentas": [
+        "British Motors"
+      ],
+      "blanco": "quadis-british-blanco.svg",
+      "negro": "quadis-british-negro.svg"
+    },
+    "empresas": {
+      "nombre": "QUADIS Empresas",
+      "monday": [
+        "QUADIS Empresas"
+      ],
+      "cuentas": [
+        "Quadis Empresas"
+      ],
+      "nota": "el nombre va en naranja QUADIS en las dos versiones",
+      "blanco": "quadis-empresas-blanco.svg",
+      "negro": "quadis-empresas-negro.svg"
+    },
+    "rentacar": {
+      "nombre": "QUADIS Rent a Car",
+      "monday": [
+        "QUADIS Rent a Car"
+      ],
+      "cuentas": [
+        "Quadis Rent a Car"
+      ],
+      "nota": "el nombre va en naranja QUADIS en las dos versiones",
+      "blanco": "quadis-rentacar-blanco.svg",
+      "negro": "quadis-rentacar-negro.svg"
+    },
+    "motostore": {
+      "nombre": "QUADIS Moto Store",
+      "monday": [
+        "VOGE"
+      ],
+      "cuentas": [
+        "QUADIS Voge"
+      ],
+      "nota": "el nombre va en naranja; VOGE se vende en Moto Store (carpeta VOGE dentro de Moto Store en Drive), por confirmar",
+      "blanco": "quadis-motostore-blanco.svg",
+      "negro": "quadis-motostore-negro.svg"
+    },
+    "smart": {
+      "nombre": "QUADIS smart",
+      "monday": [
+        "smart"
+      ],
+      "cuentas": [
+        "smart QUADIS"
+      ],
+      "nota": "logo vertical (QUADIS / emblema smart / smart) del PDF de Drive; la versión blanca la ha derivado sb",
+      "blanco": "quadis-smart-blanco.svg",
+      "negro": "quadis-smart-negro.svg"
+    },
+    "mobikorea": {
+      "nombre": "QUADIS Mobikorea",
+      "monday": [],
+      "cuentas": [
+        "Mobikorea SA"
+      ],
+      "blanco": "quadis-mobikorea-blanco.svg",
+      "negro": "quadis-mobikorea-negro.svg"
+    },
+    "asian": {
+      "nombre": "QUADIS Asian",
+      "monday": [],
+      "cuentas": [],
+      "blanco": "quadis-asian-blanco.svg",
+      "negro": "quadis-asian-negro.svg"
+    },
+    "mitsubishi": {
+      "nombre": "QUADIS Mitsubishi Motors",
+      "monday": [],
+      "cuentas": [],
+      "nota": "lleva el emblema Mitsubishi en rojo; en Drive los archivos Pos/Neg venían cruzados",
+      "blanco": "quadis-mitsubishi-blanco.svg",
+      "negro": "quadis-mitsubishi-negro.svg"
+    },
+    "seguros": {
+      "nombre": "QUADIS Seguros",
+      "monday": [],
+      "cuentas": [],
+      "nota": "el nombre va en naranja",
+      "blanco": "quadis-seguros-blanco.svg",
+      "negro": "quadis-seguros-negro.svg"
+    },
+    "select": {
+      "nombre": "QUADIS Select",
+      "monday": [],
+      "cuentas": [],
+      "nota": "el nombre va en naranja",
+      "blanco": "quadis-select-blanco.svg",
+      "negro": "quadis-select-negro.svg"
+    },
+    "munich": {
+      "nombre": "QUADIS Munich (BMW, MINI, Motorrad)",
+      "monday": [
+        "BMW QUADIS Munich",
+        "Mini QUADIS Munich",
+        "Motorrad QUADIS Munich"
+      ],
+      "cuentas": [
+        "QUADIS Munich"
+      ],
+      "nota": "en Drive no hay vector, solo PNG (Enric, 3-12: si no hay vector, PNG): SVG con el PNG dentro (concesiones/png_a_svg.py) a partir de quadis-munich-blanco.png; la versión negra la ha derivado sb. Hay también PNG con BMW, MINI y Motorrad",
+      "blanco": "quadis-munich-blanco.svg",
+      "negro": "quadis-munich-negro.svg"
+    },
+    "ducati": {
+      "nombre": "Ducati Barcelona",
+      "monday": [
+        "Ducati Barcelona"
+      ],
+      "cuentas": [
+        "Ducati Barcelona"
+      ],
+      "nota": "en Drive no hay vector, solo PNG: SVG con el PNG dentro (concesiones/png_a_svg.py) a partir de Logo_Ducati-Barcelona-negro.png; la versión blanca la ha derivado sb. El logo principal es rojo (Logo_Ducati-Barcelona.png)",
+      "blanco": "quadis-ducati-blanco.svg",
+      "negro": "quadis-ducati-negro.svg"
+    }
+  },
+  "sin_logo": {}
+}

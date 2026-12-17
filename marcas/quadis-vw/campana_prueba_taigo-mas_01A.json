@@ -1,0 +1,31 @@
+{
+ "client": "quadis-vw",
+ "campaign": "taigo-mas",
+ "version": "01A",
+ "objective": "conversion",
+ "mode": "sin_datos",
+ "theme": "oscuro",
+ "languages": ["es"],
+ "source_of_truth": [
+  {"figure": "23.300 €", "url": "monday:12201390209 (brief: Taigo \"Más\" 116cv 6vel. desde 23.300€)", "verified": "2026-11-24"}
+ ],
+ "sources": {"mirador": "6A5OQtbiJO", "estudio": "rgBqoOKxtc"},
+ "photos": {},
+ "pieces": [
+  {"name": "12201390209_Estatica_1_es_feed45", "pattern": "hero_overlay", "format": "feed_45", "scene": "mirador", "copy": "taigo", "ai": "modified"},
+  {"name": "12201390209_Estatica_1_es_v916", "pattern": "hero_overlay", "format": "vertical_916", "scene": "mirador", "copy": "taigo", "ai": "modified"},
+  {"name": "12201390209_Estatica_2_es_feed45", "pattern": "hero_overlay", "format": "feed_45", "scene": "estudio", "copy": "taigo"},
+  {"name": "12201390209_Estatica_2_es_v916", "pattern": "hero_overlay", "format": "vertical_916", "scene": "estudio", "copy": "taigo"}
+ ],
+ "copy": {
+  "es": {
+   "chip": "Entrega inmediata",
+   "taigo": {
+    "h": "Taigo «Más»",
+    "sub": "116 CV · cambio manual de 6 velocidades",
+    "price": {"prefix": "desde", "value": "23.300 €", "unit": ""},
+    "legal": "Precio sujeto a financiación. Vehículos de stock con entrega inmediata."
+   }
+  }
+ }
+}

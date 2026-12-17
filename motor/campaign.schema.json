@@ -1,0 +1,557 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "ai-creatives/campaign.schema.json",
+ "title": "AI Creatives · Campaña",
+ "description": "Lo único que cambia entre hornadas y rondas. Cada ronda es una versión nueva (01A, 01B…).",
+ "type": "object",
+ "required": [
+  "client",
+  "campaign",
+  "version",
+  "mode",
+  "photos",
+  "pieces",
+  "copy"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "client": {
+   "type": "string",
+   "description": "Slug del brand pack (clientes/<client>/brand_pack.json)"
+  },
+  "campaign": {
+   "type": "string",
+   "pattern": "^[a-z0-9-]+$"
+  },
+  "version": {
+   "type": "string",
+   "pattern": "^[0-9]{2}[A-Z]$"
+  },
+  "objective": {
+   "enum": [
+    "conversion",
+    "awareness"
+   ]
+  },
+  "mode": {
+   "enum": [
+    "con_datos",
+    "sin_datos"
+   ],
+   "description": "Si el cliente comparte KPI de campaña o no"
+  },
+  "theme": {
+   "type": "string",
+   "description": "Tema por defecto del brand pack para todas las piezas"
+  },
+  "languages": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "source_of_truth": {
+   "type": "array",
+   "description": "Cada cifra que sale en una pieza, con su fuente y la fecha en que se verificó",
+   "items": {
+    "type": "object",
+    "required": [
+     "figure",
+     "url",
+     "verified"
+    ],
+    "properties": {
+     "figure": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     },
+     "verified": {
+      "type": "string",
+      "description": "YYYY-MM-DD"
+     }
+    }
+   }
+  },
+  "excluded_claims": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Lo que se dejó fuera por no estar verificado"
+  },
+  "lines": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "code",
+     "axis",
+     "approach",
+     "hypothesis",
+     "status"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "code": {
+      "type": "string",
+      "pattern": "^L[0-9]+$"
+     },
+     "axis": {
+      "type": "string",
+      "description": "Eje de mensaje"
+     },
+     "approach": {
+      "type": "string",
+      "description": "Enfoque visual"
+     },
+     "hypothesis": {
+      "type": "string"
+     },
+     "claim": {
+      "type": "string"
+     },
+     "assets": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "reading": {
+      "type": "string",
+      "description": "Con datos: la métrica. Sin datos: ranking del cliente"
+     },
+     "status": {
+      "enum": [
+       "propuesta",
+       "validacion",
+       "viva",
+       "iteracion",
+       "refresco",
+       "descartada"
+      ]
+     },
+     "launched": {
+      "type": "string",
+      "description": "YYYY-MM-DD en que entró en cuenta"
+     }
+    }
+   }
+  },
+  "batches": {
+   "type": "array",
+   "description": "Registro de hornadas: qué se generó, cuánto costó y qué pasó QA",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "type",
+     "date"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "type": {
+      "enum": [
+       "H0",
+       "H1",
+       "iteracion",
+       "variacion",
+       "refresco",
+       "exploracion"
+      ]
+     },
+     "date": {
+      "type": "string"
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "model": {
+      "type": "string"
+     },
+     "credits": {
+      "type": "number",
+      "description": "Saldo antes − saldo después"
+     },
+     "approved": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Identificadores de Magnific aprobados en QA"
+     },
+     "rejected": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "reason": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "requested_by": {
+      "type": "string",
+      "description": "Variación: quién la pidió y qué"
+     }
+    }
+   }
+  },
+  "sources": {
+   "type": "object",
+   "description": "clave → identificador de Magnific. El motor busca sources/<clave>.png",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "photos": {
+   "type": "object",
+   "description": "Recortes. strip = franja vertical a toda la altura; band = banda horizontal a todo el ancho; frame = el mayor rectángulo w:h que cabe, centrado en (center_x, center_y). Las piezas clean salen a w×h exactos",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "source",
+     "kind",
+     "w",
+     "h"
+    ],
+    "properties": {
+     "source": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "strip",
+       "band",
+       "frame"
+      ]
+     },
+     "w": {
+      "type": "integer"
+     },
+     "h": {
+      "type": "integer"
+     },
+     "center_x": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     },
+     "top_px": {
+      "type": "integer"
+     },
+     "center_y": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     }
+    }
+   }
+  },
+  "pieces": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "name"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Plantilla con {campaign}, {lang}, {version}"
+     },
+     "layout": {
+      "type": "string",
+      "description": "Clave de layouts del brand pack (no se usa en piezas clean)"
+     },
+     "copy": {
+      "type": "string",
+      "description": "Clave del bloque de copy"
+     },
+     "photo": {
+      "type": "string",
+      "description": "Clave de photos; sin ella se usa la variante no_photo"
+     },
+     "theme": {
+      "type": "string"
+     },
+     "line": {
+      "type": "string"
+     },
+     "clean": {
+      "type": "boolean",
+      "description": "Imagen limpia (PMax): solo el recorte de la foto a su tamaño final, sin texto ni logo, sin idioma"
+     },
+     "video": {
+      "type": "string",
+      "description": "Clave de videos: la pieza sale en MP4 con la escena animada bajo la capa estática de texto y logo"
+     },
+     "duration": {
+      "type": "number",
+      "description": "Segundos del MP4 (por defecto 5; el vídeo de origen se repite si es más corto)"
+     },
+     "for_each": {
+      "enum": [
+       "products",
+       "cards"
+      ],
+      "description": "Replica la pieza por cada producto de products, o por cada tarjeta de un carrusel panorámico"
+     },
+     "pattern": {
+      "enum": [
+       "clean",
+       "hero_overlay",
+       "photo_band",
+       "split",
+       "product_card",
+       "text_only",
+       "data_point",
+       "quote",
+       "duo",
+       "carousel_card"
+      ],
+      "description": "Patrón del catálogo del core (references/patrones.md). Excluyente con layout"
+     },
+     "format": {
+      "enum": [
+       "feed_45",
+       "square",
+       "vertical_916",
+       "landscape_191",
+       "google_45"
+      ],
+      "description": "Lienzo de plataforma (references/plataformas.md). Obligatorio con pattern"
+     },
+     "platform": {
+      "enum": [
+       "meta",
+       "google"
+      ],
+      "description": "Destino. En Google no se compone chip ni nada que parezca botón"
+     },
+     "scene": {
+      "type": "string",
+      "description": "Clave de sources de la escena para el slot photo; el recorte lo deriva el motor del patrón"
+     },
+     "scene2": {
+      "type": "string",
+      "description": "Clave de sources para photo2 (patrón duo)"
+     },
+     "center": {
+      "type": "array",
+      "items": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Centro del recorte de scene [x, y] en 0–1"
+     },
+     "center2": {
+      "type": "array",
+      "items": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "photo2": {
+      "type": "string",
+      "description": "Clave de photos para el segundo marco (alternativa a scene2)"
+     },
+     "cutout": {
+      "type": "string",
+      "description": "Clave de cutouts: producto recortado con alfa (patrón product_card)"
+     },
+     "index": {
+      "type": "string",
+      "description": "Índice de tarjeta de carrusel («1/4»)"
+     },
+     "ai": {
+      "enum": [
+       "generated",
+       "modified"
+      ],
+      "description": "Insignia de contenido IA que compone el motor"
+     },
+     "chip": {
+      "type": "boolean",
+      "description": "false para no componer el chip en esta pieza"
+     },
+     "meta_disclaimer": {
+      "type": "boolean",
+      "description": "El anuncio lleva aviso legal de Meta (crédito, sorteo…): en 9:16 la zona inferior sube a 672 px"
+     },
+     "panorama": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 10,
+      "description": "Carrusel panorámico: número de tarjetas en que se parte la escena (que debe medir N:1). Con for_each: \"cards\"; {card} y {cards} en nombre y copy"
+     }
+    },
+    "patternProperties": {
+     "^_": {}
+    }
+   }
+  },
+  "copy": {
+   "type": "object",
+   "description": "idioma → { chip, <bloque>: {h, sub, data, bullets} }. Admite <br>, <b>, <i> y &nbsp;",
+   "additionalProperties": {
+    "type": "object",
+    "properties": {
+     "chip": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": {
+     "oneOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "object",
+       "required": [],
+       "properties": {
+        "h": {
+         "type": "string"
+        },
+        "sub": {
+         "type": "string"
+        },
+        "data": {
+         "type": "string"
+        },
+        "bullets": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "legal": {
+         "type": "string",
+         "description": "Texto legal de la pieza; lo compone el motor en la caja legal del layout"
+        },
+        "price": {
+         "oneOf": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "object",
+           "properties": {
+            "prefix": {
+             "type": "string"
+            },
+            "value": {
+             "type": "string"
+            },
+            "unit": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "value"
+           ],
+           "additionalProperties": false
+          }
+         ],
+         "description": "Precio con condición: «desde 149 €/mes» o {prefix, value, unit}"
+        },
+        "quote": {
+         "type": "string",
+         "description": "Cita (patrón quote)"
+        },
+        "author": {
+         "type": "string",
+         "description": "Quién dice la cita"
+        }
+       },
+       "additionalProperties": false
+      }
+     ]
+    }
+   }
+  },
+  "text_assets": {
+   "type": "object",
+   "description": "Textos de Google PMax por idioma. Límites de Google: titulares ≤30 (3–15, al menos uno ≤15), titulares largos ≤90 (1–5), descripciones ≤90 (2–5), business_name ≤25",
+   "additionalProperties": {
+    "type": "object",
+    "properties": {
+     "headlines": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "long_headlines": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "descriptions": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "business_name": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "videos": {
+   "type": "object",
+   "description": "clave de escena → identificador del vídeo en Magnific (animación de ambiente de esa escena, sin texto). El motor busca sources/<clave>.mp4",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "products": {
+   "type": "object",
+   "description": "Lote por producto o modelo: clave → campos libres (name, price, scene…). Las piezas con for_each:'products' y las claves con {p} de photos, sources y copy se replican por cada clave; {p} es la clave y {p.campo} un campo",
+   "additionalProperties": {
+    "type": "object",
+    "additionalProperties": {
+     "type": [
+      "string",
+      "number"
+     ]
+    }
+   }
+  },
+  "legal_default": {
+   "type": "object",
+   "description": "idioma → texto legal por defecto de la campaña; se aplica a los bloques sin legal propio",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "cutouts": {
+   "type": "object",
+   "description": "clave → archivo PNG con alfa en campanas/<campaña>/sources/ (producto recortado, nunca generado)",
+   "additionalProperties": {
+    "type": "string"
+   }
+  }
+ }
+}

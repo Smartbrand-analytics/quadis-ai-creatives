@@ -1,0 +1,632 @@
+{
+  "client": "quadis-byd",
+  "name": "QUADIS · BYD (concesión QUADIS Dream)",
+  "version": "0.2",
+  "validated": "",
+  "source_manual": "Borrador v0.2 de sb (3-12-2026; revisa el v0.1 del 2-12-2026 con las respuestas de Enric) con el material de Enric en Drive «Material cliente»: logo de Logos/Marcas/BYD (Logo.pdf vector: gris, rojo y blanco), colores y jerarquía del logo de «Guía identidad visual BYD» (BYD España 2026, circular DMK 41/2026) y del «Dealership Visual Identity 2022» (gris #686D71 Pantone Cool Gray 11 C, rojo #D70C19 Pantone 199 C); reglas de Learnings BYD (Monday). Tipografía: la guía 2026 pide DIN 2014 Bold (titulares y precios) y SF Pro Display (cuerpo). Enric nos pasó el 3-12 SF Pro Display Regular y Bold y varias DIN; de DIN 2014 solo trae la Extra Bold Italic, así que titulares, precio y chip van de momento en DIN Condensed Bold (DIN Black no tiene el signo €). Las licencias las tiene sb por DeA, no por BYD. Logo de concesión: Logos/Concesiones/Dream (SVG).",
+  "contacts": {
+    "validator": "Enric (diseño) · Marc (criterio)",
+    "response_hours": 24
+  },
+  "kit": {
+    "storage": "sb",
+    "files": {
+      "SFProDisplay-Regular.ttf": {
+        "path": "marcas/quadis-byd/kit_src/SFProDisplay-Regular.ttf"
+      },
+      "SFProDisplay-Bold.ttf": {
+        "path": "marcas/quadis-byd/kit_src/SFProDisplay-Bold.ttf"
+      },
+      "DINCondensed-Bold.ttf": {
+        "path": "marcas/quadis-byd/kit_src/DINCondensed-Bold.ttf"
+      },
+      "logo-byd-blanco.svg": {
+        "path": "marcas/quadis-byd/kit_src/logo-byd-blanco.svg"
+      },
+      "logo-byd-gris.svg": {
+        "path": "marcas/quadis-byd/kit_src/logo-byd-gris.svg"
+      },
+      "logo-byd-rojo.svg": {
+        "path": "marcas/quadis-byd/kit_src/logo-byd-rojo.svg"
+      },
+      "quadis-motorsol-blanco.svg": {
+        "path": "marcas/concesiones/quadis-motorsol-blanco.svg"
+      },
+      "quadis-motorsol-negro.svg": {
+        "path": "marcas/concesiones/quadis-motorsol-negro.svg"
+      },
+      "quadis-marza-blanco.svg": {
+        "path": "marcas/concesiones/quadis-marza-blanco.svg"
+      },
+      "quadis-marza-negro.svg": {
+        "path": "marcas/concesiones/quadis-marza-negro.svg"
+      },
+      "quadis-dream-blanco.svg": {
+        "path": "marcas/concesiones/quadis-dream-blanco.svg"
+      },
+      "quadis-dream-negro.svg": {
+        "path": "marcas/concesiones/quadis-dream-negro.svg"
+      },
+      "quadis-auto95-blanco.svg": {
+        "path": "marcas/concesiones/quadis-auto95-blanco.svg"
+      },
+      "quadis-auto95-negro.svg": {
+        "path": "marcas/concesiones/quadis-auto95-negro.svg"
+      },
+      "quadis-andreu-blanco.svg": {
+        "path": "marcas/concesiones/quadis-andreu-blanco.svg"
+      },
+      "quadis-andreu-negro.svg": {
+        "path": "marcas/concesiones/quadis-andreu-negro.svg"
+      },
+      "quadis-armotors-blanco.svg": {
+        "path": "marcas/concesiones/quadis-armotors-blanco.svg"
+      },
+      "quadis-armotors-negro.svg": {
+        "path": "marcas/concesiones/quadis-armotors-negro.svg"
+      },
+      "quadis-ibertecno-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ibertecno-blanco.svg"
+      },
+      "quadis-ibertecno-negro.svg": {
+        "path": "marcas/concesiones/quadis-ibertecno-negro.svg"
+      },
+      "quadis-landmotors-blanco.svg": {
+        "path": "marcas/concesiones/quadis-landmotors-blanco.svg"
+      },
+      "quadis-landmotors-negro.svg": {
+        "path": "marcas/concesiones/quadis-landmotors-negro.svg"
+      },
+      "quadis-llansa-blanco.svg": {
+        "path": "marcas/concesiones/quadis-llansa-blanco.svg"
+      },
+      "quadis-llansa-negro.svg": {
+        "path": "marcas/concesiones/quadis-llansa-negro.svg"
+      },
+      "quadis-leonauto-blanco.svg": {
+        "path": "marcas/concesiones/quadis-leonauto-blanco.svg"
+      },
+      "quadis-leonauto-negro.svg": {
+        "path": "marcas/concesiones/quadis-leonauto-negro.svg"
+      },
+      "quadis-autolica-blanco.svg": {
+        "path": "marcas/concesiones/quadis-autolica-blanco.svg"
+      },
+      "quadis-autolica-negro.svg": {
+        "path": "marcas/concesiones/quadis-autolica-negro.svg"
+      },
+      "quadis-ebro-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ebro-blanco.svg"
+      },
+      "quadis-ebro-negro.svg": {
+        "path": "marcas/concesiones/quadis-ebro-negro.svg"
+      },
+      "quadis-gallery-blanco.svg": {
+        "path": "marcas/concesiones/quadis-gallery-blanco.svg"
+      },
+      "quadis-gallery-negro.svg": {
+        "path": "marcas/concesiones/quadis-gallery-negro.svg"
+      },
+      "quadis-british-blanco.svg": {
+        "path": "marcas/concesiones/quadis-british-blanco.svg"
+      },
+      "quadis-british-negro.svg": {
+        "path": "marcas/concesiones/quadis-british-negro.svg"
+      },
+      "quadis-empresas-blanco.svg": {
+        "path": "marcas/concesiones/quadis-empresas-blanco.svg"
+      },
+      "quadis-empresas-negro.svg": {
+        "path": "marcas/concesiones/quadis-empresas-negro.svg"
+      },
+      "quadis-rentacar-blanco.svg": {
+        "path": "marcas/concesiones/quadis-rentacar-blanco.svg"
+      },
+      "quadis-rentacar-negro.svg": {
+        "path": "marcas/concesiones/quadis-rentacar-negro.svg"
+      },
+      "quadis-motostore-blanco.svg": {
+        "path": "marcas/concesiones/quadis-motostore-blanco.svg"
+      },
+      "quadis-motostore-negro.svg": {
+        "path": "marcas/concesiones/quadis-motostore-negro.svg"
+      },
+      "quadis-smart-blanco.svg": {
+        "path": "marcas/concesiones/quadis-smart-blanco.svg"
+      },
+      "quadis-smart-negro.svg": {
+        "path": "marcas/concesiones/quadis-smart-negro.svg"
+      },
+      "quadis-mobikorea-blanco.svg": {
+        "path": "marcas/concesiones/quadis-mobikorea-blanco.svg"
+      },
+      "quadis-mobikorea-negro.svg": {
+        "path": "marcas/concesiones/quadis-mobikorea-negro.svg"
+      },
+      "quadis-asian-blanco.svg": {
+        "path": "marcas/concesiones/quadis-asian-blanco.svg"
+      },
+      "quadis-asian-negro.svg": {
+        "path": "marcas/concesiones/quadis-asian-negro.svg"
+      },
+      "quadis-mitsubishi-blanco.svg": {
+        "path": "marcas/concesiones/quadis-mitsubishi-blanco.svg"
+      },
+      "quadis-mitsubishi-negro.svg": {
+        "path": "marcas/concesiones/quadis-mitsubishi-negro.svg"
+      },
+      "quadis-seguros-blanco.svg": {
+        "path": "marcas/concesiones/quadis-seguros-blanco.svg"
+      },
+      "quadis-seguros-negro.svg": {
+        "path": "marcas/concesiones/quadis-seguros-negro.svg"
+      },
+      "quadis-select-blanco.svg": {
+        "path": "marcas/concesiones/quadis-select-blanco.svg"
+      },
+      "quadis-select-negro.svg": {
+        "path": "marcas/concesiones/quadis-select-negro.svg"
+      },
+      "quadis-munich-blanco.svg": {
+        "path": "marcas/concesiones/quadis-munich-blanco.svg"
+      },
+      "quadis-munich-negro.svg": {
+        "path": "marcas/concesiones/quadis-munich-negro.svg"
+      },
+      "quadis-ducati-blanco.svg": {
+        "path": "marcas/concesiones/quadis-ducati-blanco.svg"
+      },
+      "quadis-ducati-negro.svg": {
+        "path": "marcas/concesiones/quadis-ducati-negro.svg"
+      }
+    }
+  },
+  "palette": {
+    "blanco": {
+      "hex": "#FFFFFF"
+    },
+    "gris_byd": {
+      "hex": "#686D71",
+      "pantone": "Cool Gray 11 C",
+      "name": "Gris BYD (logo sobre fondo claro)"
+    },
+    "rojo_byd": {
+      "hex": "#D70C19",
+      "pantone": "199 C",
+      "name": "Rojo BYD (solo contraste puntual o CTA, casi nunca se usa; logo rojo reservado al Grupo)"
+    },
+    "azul_noche": {
+      "hex": "#18193F",
+      "pantone": "2766 C"
+    },
+    "azul_medio": {
+      "hex": "#4F9EDD",
+      "pantone": "2390 C"
+    },
+    "azul_claro": {
+      "hex": "#80C9FF",
+      "pantone": "2171 C"
+    },
+    "azul_hielo": {
+      "hex": "#B9F6FC",
+      "pantone": "636 C"
+    },
+    "gris_oscuro": {
+      "hex": "#4E5356",
+      "pantone": "432 C"
+    },
+    "gris_medio": {
+      "hex": "#7A8080",
+      "pantone": "Cool Gray 9 C"
+    },
+    "gris_claro": {
+      "hex": "#D4D8DB",
+      "pantone": "427 C"
+    },
+    "gris_fondo": {
+      "hex": "#EFEFEF",
+      "pantone": "P 179-2 C"
+    }
+  },
+  "palette_rules": {
+    "backgrounds": [
+      "blanco",
+      "gris_fondo",
+      "azul_noche",
+      "gris_oscuro"
+    ],
+    "accent": {
+      "color": "azul_claro",
+      "only_on": [
+        "azul_noche",
+        "gris_oscuro"
+      ],
+      "use": "Chip y marcadores sobre fondo oscuro. El rojo BYD solo como contraste puntual o en el CTA, nunca de fondo (Learnings BYD; Enric, 3-12: casi no se usa)"
+    }
+  },
+  "fonts": [
+    {
+      "family": "SF Pro Display",
+      "weight": 400,
+      "file": "SFProDisplay-Regular.ttf"
+    },
+    {
+      "family": "SF Pro Display",
+      "weight": 700,
+      "file": "SFProDisplay-Bold.ttf"
+    },
+    {
+      "family": "DIN Condensed",
+      "weight": 700,
+      "file": "DINCondensed-Bold.ttf"
+    }
+  ],
+  "logos": {
+    "byd_blanco": {
+      "file": "logo-byd-blanco.svg",
+      "min_width_px": 120
+    },
+    "byd_gris": {
+      "file": "logo-byd-gris.svg",
+      "min_width_px": 120
+    },
+    "byd_rojo": {
+      "file": "logo-byd-rojo.svg",
+      "min_width_px": 120
+    },
+    "quadis_motorsol_blanco": {
+      "file": "quadis-motorsol-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_motorsol_negro": {
+      "file": "quadis-motorsol-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_marza_blanco": {
+      "file": "quadis-marza-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_marza_negro": {
+      "file": "quadis-marza-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_dream_blanco": {
+      "file": "quadis-dream-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_dream_negro": {
+      "file": "quadis-dream-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_auto95_blanco": {
+      "file": "quadis-auto95-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_auto95_negro": {
+      "file": "quadis-auto95-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_andreu_blanco": {
+      "file": "quadis-andreu-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_andreu_negro": {
+      "file": "quadis-andreu-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_armotors_blanco": {
+      "file": "quadis-armotors-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_armotors_negro": {
+      "file": "quadis-armotors-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ibertecno_blanco": {
+      "file": "quadis-ibertecno-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ibertecno_negro": {
+      "file": "quadis-ibertecno-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_landmotors_blanco": {
+      "file": "quadis-landmotors-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_landmotors_negro": {
+      "file": "quadis-landmotors-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_llansa_blanco": {
+      "file": "quadis-llansa-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_llansa_negro": {
+      "file": "quadis-llansa-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_leonauto_blanco": {
+      "file": "quadis-leonauto-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_leonauto_negro": {
+      "file": "quadis-leonauto-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_autolica_blanco": {
+      "file": "quadis-autolica-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_autolica_negro": {
+      "file": "quadis-autolica-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ebro_blanco": {
+      "file": "quadis-ebro-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ebro_negro": {
+      "file": "quadis-ebro-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_gallery_blanco": {
+      "file": "quadis-gallery-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_gallery_negro": {
+      "file": "quadis-gallery-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_british_blanco": {
+      "file": "quadis-british-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_british_negro": {
+      "file": "quadis-british-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_empresas_blanco": {
+      "file": "quadis-empresas-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_empresas_negro": {
+      "file": "quadis-empresas-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_rentacar_blanco": {
+      "file": "quadis-rentacar-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_rentacar_negro": {
+      "file": "quadis-rentacar-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_motostore_blanco": {
+      "file": "quadis-motostore-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_motostore_negro": {
+      "file": "quadis-motostore-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_smart_blanco": {
+      "file": "quadis-smart-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_smart_negro": {
+      "file": "quadis-smart-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_mobikorea_blanco": {
+      "file": "quadis-mobikorea-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_mobikorea_negro": {
+      "file": "quadis-mobikorea-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_asian_blanco": {
+      "file": "quadis-asian-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_asian_negro": {
+      "file": "quadis-asian-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_mitsubishi_blanco": {
+      "file": "quadis-mitsubishi-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_mitsubishi_negro": {
+      "file": "quadis-mitsubishi-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_seguros_blanco": {
+      "file": "quadis-seguros-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_seguros_negro": {
+      "file": "quadis-seguros-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_select_blanco": {
+      "file": "quadis-select-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_select_negro": {
+      "file": "quadis-select-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_munich_blanco": {
+      "file": "quadis-munich-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_munich_negro": {
+      "file": "quadis-munich-negro.svg",
+      "min_width_px": 220
+    },
+    "quadis_ducati_blanco": {
+      "file": "quadis-ducati-blanco.svg",
+      "min_width_px": 220
+    },
+    "quadis_ducati_negro": {
+      "file": "quadis-ducati-negro.svg",
+      "min_width_px": 220
+    }
+  },
+  "co_branding": [
+    {
+      "brand": "QUADIS Dream (concesión)",
+      "height_ratio": 0.63,
+      "gap_ratio": 0.47,
+      "brand_height_w": 0.074,
+      "position": "Solo si el brief pide el logo de concesión o son WOW Days y peticiones globales parecidas (PMax, Social, landing, emails; Enric, 3-12). A la derecha del logo de marca, en la misma línea, centrado en vertical. Primero la marca, después la concesión (Enric, 2-12; patrón de los WOW Days Marzá VW). Medidas de la captura de Enric (WOW Days VW Motorsol, 3-12): logo de marca de unos 80 px de alto visible en 1080 de ancho (brand_height_w 0,074; si el del tema es mayor, el motor lo baja); concesión a 0,63 de ese alto (height_ratio); separación 0,47 × ese alto (gap_ratio). Enric lo había dado de palabra como 45 px y 30 px (0,67). El motor lo aplica (LOGO2_JS); sin logo de marca, la concesión ocupa su sitio. Con dos logotipos de texto, misma altura de mayúsculas; en el PNG antiguo «Logo-BYD-QuadisDream» van separados por una línea vertical",
+      "file": "quadis-dream-blanco.svg"
+    }
+  ],
+  "themes": {
+    "oscuro": {
+      "background": "azul_noche",
+      "text": "blanco",
+      "headline": "blanco",
+      "bullet_marker": "azul_claro",
+      "chip_background": "azul_claro",
+      "chip_text": "azul_noche",
+      "logo": "byd_blanco"
+    },
+    "claro": {
+      "background": "blanco",
+      "text": "gris_oscuro",
+      "headline": "azul_noche",
+      "bullet_marker": "azul_medio",
+      "chip_background": "azul_medio",
+      "chip_text": "blanco",
+      "logo": "byd_gris"
+    }
+  },
+  "typography": {
+    "body": {
+      "family": "SF Pro Display",
+      "weight": 400
+    },
+    "headline": {
+      "family": "DIN Condensed",
+      "weight": 700,
+      "uppercase": false,
+      "line_height": 1.04
+    },
+    "sub": {
+      "family": "SF Pro Display",
+      "weight": 400,
+      "size_px": 38,
+      "line_height": 1.25,
+      "margin_top": 24
+    },
+    "data": {
+      "family": "DIN Condensed",
+      "weight": 700,
+      "size_px": 140,
+      "line_height": 1,
+      "margin_top": 30
+    },
+    "bullets": {
+      "size_px": 32,
+      "line_height": 1.35,
+      "margin_top": 36,
+      "marker_width": 6,
+      "indent": 22,
+      "gap": 22
+    },
+    "chip": {
+      "family": "DIN Condensed",
+      "weight": 700,
+      "size_px": 30,
+      "padding": [
+        14,
+        26
+      ]
+    },
+    "legal": {
+      "family": "SF Pro Display",
+      "weight": 400,
+      "size_px": 22,
+      "line_height": 1.3
+    },
+    "price": {
+      "family": "DIN Condensed",
+      "weight": 700,
+      "size_px": 96,
+      "weight_unit": 400
+    },
+    "quote": {
+      "family": "DIN Condensed",
+      "weight": 700,
+      "size_px": 60,
+      "line_height": 1.2
+    }
+  },
+  "rules": {
+    "headline": {
+      "max_chars": 40,
+      "max_words": 7,
+      "max_lines": 3,
+      "align": "left"
+    },
+    "prohibitions": [
+      "El coche no se genera ni se cambia: sale de la foto oficial (configurador de la marca para VN, foto de la concesión o de quadis.es para VO) con posición, color, llantas, emblemas y matrícula fijos (método coche fijo)",
+      "Ningún precio, cuota ni descuento que no esté en el brief y en la fuente de verdad (guardarraíl de cifras de la Mesa)",
+      "Precio siempre visible: regla de diseño de QUADIS (sin versiones sin texto)",
+      "Sin personas identificables, sin otros coches, sin rótulos ni texto generado por la IA",
+      "El coche nunca en un carril de circulación: aparcado en mirador, explanada o aparcamiento",
+      "Fotos de VO: no recortar el coche (sale entero, tal como lo da la concesión)",
+      "El logo BYD en rojo no se usa en comunicación comercial: blanco sobre fondo oscuro o imagen; gris solo sobre fondos muy claros (guía 2026)",
+      "El rojo nunca de fondo ni como color dominante: solo contraste puntual o CTA (Learnings BYD; Enric, 3-12)",
+      "Coches enteros en el encuadre (Learnings BYD)",
+      "No escribir el nombre del modelo en texto corrido como titular: la marca exige su logotipo propio (guía 2026). Hasta tener los logotipos de modelo, el nombre va en el cuerpo de texto"
+    ],
+    "naming": [
+      "BYD en mayúsculas; modelos como los escribe BYD (Dolphin Surf, Seal U, Atto 2, Sealion 7)",
+      "«Desde» delante de todo precio"
+    ],
+    "photo_style": [
+      "Fotos del portal oficial de imágenes de BYD (acceso en el doc Learnings BYD de Monday) o del configurador; para VO la foto de la concesión",
+      "Fondos: urbanos reales minimalistas o abstractos geométricos en azules, verdes, violetas o grises (Learnings BYD)",
+      "Exportar en sRGB a 72 ppp; PNG si hay texto pequeño o logos (guía 2026 §3)",
+      "La foto manda: el color de fondo se elige según la foto y el color del coche (Enric, 3-12)"
+    ],
+    "notes": [
+      "Logo principal: BYD (blanco por defecto); secundario: QUADIS Dream. Primero la marca, después la concesión",
+      "Estructura que pide BYD para vídeo/carrusel: 1) modelo y claim, 2) campaña de precio, 3) USP, 4) CTA, 5) cierre de concesionario (guía 2026 §2)",
+      "Faldón de concesionario: dirección, web, sin promociones paralelas (guía 2026 §2)",
+      "Fondo: lo normal es claro. El oscuro se usa poco; cuando haga falta, mejor azul noche que gris oscuro, según el color del coche (Enric, 3-12)",
+      "Validado por Enric (3-12): colores, chip, tamaños (salvo el logo de concesión) y reglas de foto",
+      "Logo de concesión: por defecto los anuncios NO lo llevan (Enric, 3-12; Marc tiene que darlo por bueno, pero Enric dice que es un sí), por eso los temas no traen logo2. Solo si el brief lo pide o son WOW Days y peticiones globales parecidas (PMax, Social, landing, emails) la Mesa marca logo_concesion en el encargo y la sesión pone quadis_<concesion>_blanco en el tema oscuro y quadis_<concesion>_negro en el claro. Si esa concesión no tiene logo, la pieza sale sin él y se avisa en notas",
+      "Maquetación, tamaños y distintivos (precio tachado, descuento, sellos DGT…) cambian según la campaña y el brief: los temas y patrones de este pack son la base, no una plantilla cerrada (Enric, 3-12)",
+      "Tema según la foto: oscuro si la foto es oscura, claro si es clara. Si aun así el texto no se lee, degradado del color del fondo a transparente detrás del texto (negro o blanco, según el tema); el patrón hero_overlay ya lo pone (Enric, 3-12)",
+      "Logo de marca: no siempre va; lo decide el brief (Enric, 3-12). Por defecto sí; en la Mesa se puede quitar en cada encargo"
+    ],
+    "legal_required": true,
+    "legal_min_px": 20
+  },
+  "source_of_truth": [
+    "Brief del ítem de Monday (tablero 255688713) y URL de la oferta en quadis.es"
+  ],
+  "pending": [
+    "Fuentes: se pueden usar las que pasó Enric (DIN y SF Pro, licencias de sb por DeA; Enric, 3-12: «que tire con esas»). Enric pedirá si BYD tiene más fuentes oficiales, también para el naming de los modelos. Marc: confirmación formal",
+    "Titulares y precios en DIN Condensed Bold «por ahora» (Enric, 3-12). A veces usan también Montserrat; y la fuente que pasó el cliente (Drive › Tipografias › BYD) es Source Sans Pro, libre (OFL), que también podría valer. Si un día llega DIN 2014 Bold recta, se cambia",
+    "Logotipos de modelo: sacarlos de la web o de la documentación de BYD, o pedirlos a BYD (Enric, 3-12). Hasta tenerlos, el nombre del modelo va en texto",
+    "Logo de concesión junto al de BYD: alto 0,63 del de marca y separación 0,47 (captura de Enric de WOW Days, 3-12). Enric: revisarlo con una pieza",
+    "Marc: validar reglas y naming",
+    "Marc: confirmación formal de que los anuncios no llevan logo de concesión salvo brief, WOW Days o peticiones globales (Enric, 3-12: es un sí)"
+  ],
+  "style": {
+    "chip": {
+      "radius": 999
+    },
+    "price": {
+      "shape": "none",
+      "radius": 0
+    }
+  }
+}

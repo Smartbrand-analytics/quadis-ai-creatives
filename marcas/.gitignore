@@ -1,0 +1,3 @@
+# Fuentes con licencia de QUADIS: no van al repo. Se copian del artefacto «QUADIS Design System» (project/assets/fonts/).
+*.ttf
+*.otf
