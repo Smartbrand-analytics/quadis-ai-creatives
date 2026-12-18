@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kit de encargos QUADIS</title>
+<meta name="claude:search" content="Portada del kit de encargos de diseño: lista los archivos que usa la sesión que compone piezas de anuncios (manual, scripts de fondos, brand packs con logos y fuentes, y el motor de composición). Es una página de índice sencilla, sin controles.">
+<style>
+:root { --papel: #f3f5f8; --tinta: #121722; --tenue: #586173; --linea: #dde2ea; --sup: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --papel: #0e1117; --tinta: #e6e9f0; --tenue: #98a1b3; --linea: #262c38; --sup: #161a22; color-scheme: dark; } }
+:root[data-theme="dark"] { --papel: #0e1117; --tinta: #e6e9f0; --tenue: #98a1b3; --linea: #262c38; --sup: #161a22; color-scheme: dark; }
+body { background: var(--papel); color: var(--tinta); font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 16px 48px; display: grid; gap: 16px; }
+h1 { font-size: 26px; margin: 0; } p { margin: 0; color: var(--tenue); }
+ul { margin: 0; padding: 14px 18px 14px 34px; background: var(--sup); border: 1px solid var(--linea); border-radius: 8px; display: grid; gap: 6px; }
+code { font: 13px ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+</style>
+<main>
+  <h1>Kit de encargos de diseño · QUADIS</h1>
+  <p>Lo que necesita la sesión de Claude que atiende los encargos de la Mesa de montaje: scripts del método coche fijo, manual, brand packs (con sus logos, los de concesión y fuentes) y copia del motor de composición de ai-creatives. Se publica desde el repositorio <code>quadis-ai-creatives</code> (rama <code>main</code>; esta portada es <code>kit/index.html</code>); no se edita aquí.</p>
+  <ul>
+    <li><code>docs/ENCARGOS_DISENO.md</code> · manual paso a paso</li>
+    <li><code>scripts/fondos/</code> · <code>encargo.py</code>, <code>preparar_lienzo.py</code>, <code>integrar_coche.py</code>, <code>prompt_coche_fijo.py</code> y <code>plantilla_kia.py</code> (Kia no usa el motor: plantilla fija de sus piezas reales, 1:1 y 9:16)</li>
+    <li><code>marcas/</code> · brand packs por marca (<code>quadis-vw</code>, <code>quadis-byd</code>, <code>quadis-peugeot</code>, <code>quadis-audi</code>, <code>quadis-kia</code>), cada uno con <code>brand_pack.json</code> y <code>kit_src/</code> (logos SVG y fuentes con licencia, que solo viven aquí). Índice en <code>marcas/README.md</code></li>
+    <li><code>marcas/concesiones/</code> · logos de las 25 concesiones (<code>quadis-&lt;clave&gt;-blanco.svg</code> y <code>-negro.svg</code>), comunes a todos los packs; índice en <code>concesiones.json</code>. El encargo trae la clave en <code>concesion</code>; el logo solo se pone si trae <code>logo_concesion: true</code> (por defecto los anuncios no lo llevan). El motor lo pone a la derecha del logo de marca, a 0,63 de su alto y con separación 0,47; el logo de marca baja a unos 80 px de alto en 1080 (medidas de la captura de WOW Days de Enric)</li>
+    <li><code>motor/</code> · motor de composición de ai-creatives (v1.6) con sus esquemas</li>
+  </ul>
+</main>
+
+</body></html>
